@@ -1,0 +1,1763 @@
+{
+  "schemaVersion": 2,
+  "id": "case-003",
+  "caseVersion": 1,
+  "order": 3,
+  "access": "free",
+  "meta": {
+    "title": { "tr": "Altmışıncı Yıl Kolonyası", "en": "The Sixtieth-Year Cologne" },
+    "shareTitle": { "tr": "Altmışıncı Yıl Kolonyası", "en": "The Sixtieth-Year Cologne" },
+    "owner": "Mercanköşk",
+    "location": { "tr": "İzmir Kemeraltı", "en": "Kemeraltı, İzmir" },
+    "dateLabel": { "tr": "28 Nisan, Pazartesi", "en": "Monday, 28 April" },
+    "intro": {
+      "tr": "Mercanköşk Kolonya 1964'ten beri Kemeraltı'nda. Altmışıncı yıl için hazırlanan yeni kolonya, çıkmasına bir hafta kala pasajdaki yeni bir dükkânın rafında belirdi. Telefon dükkânın ortak telefonu; sahibi Feride Hanım bıraktı, çalışanların haberi var. Kilit açık, tutanak imzalı.\n\nFeride Hanım sabah uçağıyla İzmir'den geldi şefim. Şüphelisi belli: ay sonu ayrılacak usta. Telefonu masaya koydu, \"Dükkânın bütün sırrı bunda\" dedi. Bana da bir şişe kolonya bıraktı. Eskisinden. — M.",
+      "en": "Mercanköşk Kolonya has been in Kemeraltı since 1964. The new cologne made for its sixtieth year turned up on the shelf of a new shop in the arcade, a week before its own launch. The phone is the shop's shared phone. The owner, Feride Hanım, left it; the staff know. Unlocked, handover form signed.\n\nFeride Hanım flew in from İzmir this morning, chief. She already has a suspect: the master perfumer who leaves at the end of the month. She put the phone on the desk and said, \"Every secret the shop has is in there.\" She left me a bottle of cologne too. The old one. — M."
+    },
+    "phoneClock": "15:20",
+    "carrier": "Tünel",
+    "battery": 2
+  },
+  "keywords": [
+    {
+      "id": "sinan", "type": "person",
+      "tr": { "nom": "Sinan Usta", "acc": "Sinan Usta'yı", "dat": "Sinan Usta'ya" },
+      "en": "Sinan Usta",
+      "profile": {
+        "role": { "tr": "Kolonyayı yapan usta, otuz yıldır dükkânda", "en": "The master who makes the cologne, thirty years at the shop" },
+        "facts": [
+          {
+            "id": "f-sinan-urla",
+            "text": { "tr": "Ay sonu ayrılıp Urla'ya gidiyor", "en": "Leaving at the end of the month for Urla" },
+            "source": { "tr": "Notlar · Söylenecek", "en": "Notes · To say" },
+            "requires": { "opened": "n-taslak" }
+          },
+          {
+            "id": "f-sinan-lavanta",
+            "text": { "tr": "Lavantayı formülden kendisi çıkardı", "en": "Took the lavender out of the formula himself" },
+            "source": { "tr": "Mesajlar · Sinan Usta", "en": "Messages · Sinan Usta" },
+            "requires": { "topicDone": "t-sinan-lavanta" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "kaan", "type": "person",
+      "tr": { "nom": "Kaan", "acc": "Kaan'ı", "dat": "Kaan'a" },
+      "en": "Kaan",
+      "profile": {
+        "role": { "tr": "Feride Hanım'ın yeğeni, dükkânı büyütmek istiyor", "en": "Feride's nephew, wants the shop to grow" },
+        "facts": [
+          {
+            "id": "f-kaan-gece",
+            "text": { "tr": "24 Nisan gecesi imalathanedeydi", "en": "Was in the workshop on the night of 24 April" },
+            "source": { "tr": "Mesajlar · Kaan", "en": "Messages · Kaan" },
+            "requires": { "topicDone": "t-kaan-gece" }
+          },
+          {
+            "id": "f-kaan-defter",
+            "text": { "tr": "O gece defterde üstü çizili sayfayı gördü", "en": "Saw the page with the crossing-out in the book that night" },
+            "source": { "tr": "Mesajlar · Kaan", "en": "Messages · Kaan" },
+            "requires": { "topicDone": "t-kaan-gece" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "derya", "type": "person",
+      "tr": { "nom": "Derya", "acc": "Derya'yı", "dat": "Derya'ya" },
+      "en": "Derya",
+      "profile": {
+        "role": { "tr": "Tezgâhtar; şişe ve etiket işlerine bakıyor", "en": "Shop assistant; handles bottles and labels" },
+        "facts": [
+          {
+            "id": "f-derya-atolye",
+            "text": { "tr": "3 Nisan'da atölyeye bir defter sayfası gönderdi", "en": "Sent a page from the book to the print shop on 3 April" },
+            "source": { "tr": "Mesajlar · Levent Bey · Atölye", "en": "Messages · Levent · Print shop" },
+            "requires": { "opened": "th-atolye" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "levent", "type": "person",
+      "tr": { "nom": "Levent Bey", "acc": "Levent Bey'i", "dat": "Levent Bey'e" },
+      "en": "Levent",
+      "profile": {
+        "role": { "tr": "Şişe ve etiket tedarikçisi", "en": "Supplies the bottles and labels" },
+        "facts": [
+          {
+            "id": "f-levent-yalan",
+            "text": { "tr": "İçindekileri hiç görmediğini söylüyor", "en": "Says he never sees the ingredients" },
+            "source": { "tr": "Mesajlar · Levent Bey", "en": "Messages · Levent" },
+            "requires": { "topicDone": "t-levent" }
+          },
+          {
+            "id": "f-levent-sayfa",
+            "text": { "tr": "3 Nisan'da defter sayfasının fotoğrafını aldı", "en": "Received a photo of the book page on 3 April" },
+            "source": { "tr": "Mesajlar · Levent Bey · Atölye", "en": "Messages · Levent · Print shop" },
+            "requires": { "opened": "th-atolye" }
+          },
+          {
+            "id": "f-levent-ortak",
+            "text": { "tr": "Pasajdaki yeni dükkânın kurucu ortaklarından", "en": "One of the founding partners of the new shop in the arcade" },
+            "source": { "tr": "Arama · Semt Defteri", "en": "Search · Semt Defteri" },
+            "requires": { "opened": "p-pasaj" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "aysel", "type": "person",
+      "tr": { "nom": "Aysel Hanım", "acc": "Aysel Hanım'ı", "dat": "Aysel Hanım'a" },
+      "en": "Aysel",
+      "profile": {
+        "role": { "tr": "Karşı dükkânın sahibi, altmış yıllık rakip", "en": "Owns the shop across the street, a rival of sixty years" },
+        "facts": [
+          {
+            "id": "f-aysel-haber",
+            "text": { "tr": "Kopyayı Feride Hanım'a ilk o haber verdi", "en": "Was the first to tell Feride about the copy" },
+            "source": { "tr": "Mesajlar · Aysel Hanım", "en": "Messages · Aysel" },
+            "requires": { "opened": "th-aysel" }
+          },
+          {
+            "id": "f-aysel-sergi",
+            "text": { "tr": "24 Nisan gecesi Kaan'la imalathanedeydi", "en": "Was in the workshop with Kaan on the night of 24 April" },
+            "source": { "tr": "Mesajlar · Aysel Hanım", "en": "Messages · Aysel" },
+            "requires": { "asked": ["aysel", "ortak-sergi"] }
+          }
+        ]
+      }
+    },
+    {
+      "id": "kasa", "type": "place",
+      "tr": { "nom": "kasa", "acc": "kasayı", "dat": "kasaya", "loc": "kasada" },
+      "en": "the safe"
+    },
+    {
+      "id": "imalathane", "type": "place",
+      "tr": { "nom": "imalathane", "acc": "imalathaneyi", "dat": "imalathaneye", "loc": "imalathanede" },
+      "en": "the workshop"
+    },
+    {
+      "id": "karsi-dukkan", "type": "place",
+      "tr": { "nom": "karşı dükkân", "acc": "karşı dükkânı", "dat": "karşı dükkâna", "loc": "karşı dükkânda" },
+      "en": "the shop across the street"
+    },
+    {
+      "id": "yeni-dukkan", "type": "place",
+      "tr": { "nom": "pasajdaki yeni dükkân", "acc": "pasajdaki yeni dükkânı", "dat": "pasajdaki yeni dükkâna", "loc": "pasajdaki yeni dükkânda" },
+      "en": "the new shop in the arcade"
+    },
+    { "id": "formul-defteri", "type": "object", "tr": { "nom": "formül defteri", "acc": "formül defterini" }, "en": "the formula book" },
+    { "id": "lavanta", "type": "object", "tr": { "nom": "lavanta", "acc": "lavantayı" }, "en": "lavender" },
+    { "id": "mersin-yapragi", "type": "object", "tr": { "nom": "mersin yaprağı", "acc": "mersin yaprağını" }, "en": "myrtle leaf" },
+    { "id": "etiket-provasi", "type": "object", "tr": { "nom": "etiket provası", "acc": "etiket provasını" }, "en": "the label proof" },
+    { "id": "yaz-ikindisi", "type": "object", "tr": { "nom": "Yaz İkindisi", "acc": "Yaz İkindisi'ni" }, "en": "Yaz İkindisi" },
+    { "id": "ortak-sergi", "type": "object", "tr": { "nom": "ortak sergi", "acc": "ortak sergiyi" }, "en": "the joint exhibition" },
+    { "id": "nisan-03", "type": "time", "tr": { "nom": "3 Nisan", "loc": "3 Nisan'da" }, "en": "3 April" },
+    { "id": "nisan-10", "type": "time", "tr": { "nom": "10 Nisan", "loc": "10 Nisan'da" }, "en": "10 April" },
+    { "id": "nisan-24-gecesi", "type": "time", "tr": { "nom": "24 Nisan gecesi", "loc": "24 Nisan gecesi" }, "en": "the night of 24 April" },
+    { "id": "ortaklik-payi", "type": "motive", "tr": { "nom": "ortaklık payı" }, "en": "partnership stake" },
+    { "id": "satis-plani", "type": "motive", "tr": { "nom": "satış planı" }, "en": "sales plan" },
+    { "id": "emeklilik", "type": "motive", "tr": { "nom": "emeklilik" }, "en": "retirement" }
+  ],
+  "contacts": [
+    {
+      "id": "aysel", "name": "Aysel Hanım", "keyword": "aysel", "number": "0 5•• ••• •• 64",
+      "genericReplies": [
+        { "tr": "Bilmiyorum evladım, hiç duymadım.", "en": "I don't know, dear. Never heard of it." },
+        { "tr": "Onu bilemem. Benim aklım kendi tezgâhımda.", "en": "I couldn't say. My mind's on my own counter." }
+      ]
+    },
+    {
+      "id": "sinan", "name": "Sinan Usta", "keyword": "sinan", "number": "0 5•• ••• •• 59",
+      "genericReplies": [
+        { "tr": "Bilmem.", "en": "Don't know." },
+        { "tr": "Onu bilmiyorum. Ben imalathaneden pek çıkmam.", "en": "I don't know that. I rarely leave the workshop." }
+      ]
+    },
+    {
+      "id": "kaan", "name": "Kaan", "keyword": "kaan", "number": "0 5•• ••• •• 31",
+      "genericReplies": [
+        { "tr": "Hiç duymadım!", "en": "Never heard of it!" },
+        { "tr": "Valla bir fikrim yok! Ama sorun, sormak iyidir!", "en": "Honestly, no idea! But keep asking, asking is good!" }
+      ]
+    },
+    {
+      "id": "derya", "name": "Derya", "keyword": "derya", "number": "0 5•• ••• •• 27",
+      "genericReplies": [
+        { "tr": "Bilmiyorum, kusura bakmayın.", "en": "I don't know, I'm sorry." },
+        { "tr": "Bunu hiç duymadım. Bilmem gereken bir şey miydi?", "en": "I've never heard of that. Was I supposed to know?" }
+      ]
+    },
+    {
+      "id": "levent", "name": "Levent Bey", "keyword": "levent", "number": "0 5•• ••• •• 48",
+      "genericReplies": [
+        { "tr": "Valla hiç bilgim yok, canım.", "en": "Honestly, I've no idea, my friend." },
+        { "tr": "Ben şişeden anlarım, onu bilemem.", "en": "Bottles I know. That one, I couldn't tell you." }
+      ]
+    },
+    { "id": "atolye", "name": "Levent Bey · Atölye", "number": "0 2•• ••• •• 47" }
+  ],
+  "threads": [
+    {
+      "id": "th-aysel", "kind": "chat", "contact": "aysel",
+      "history": [
+        {
+          "from": "contact", "day": { "tr": "Dün", "en": "Yesterday" }, "time": "19:05",
+          "text": {
+            "tr": "Feride, [[yeni-dukkan|pasajdaki yeni dükkânın]] kolonyasını kokladın mı? Bir kokla, sonra beni ara.",
+            "en": "Feride, have you smelled the cologne at [[yeni-dukkan|the new shop in the arcade]]? Smell it, then call me."
+          }
+        },
+        {
+          "from": "owner", "time": "20:30",
+          "text": {
+            "tr": "Feride: Kokladım Aysel. Bizimki. Altmışıncı yıl kolonyamız, daha rafa koymadık bile.",
+            "en": "Feride: I smelled it, Aysel. It's ours. Our sixtieth-year cologne, and we haven't even put it out yet."
+          }
+        },
+        {
+          "from": "contact", "time": "20:41",
+          "text": {
+            "tr": "Ben de öyle dedim. Formülünüzü isteseydim altmış yıl önce alırdım, haberin olsun. Bu başkasının işi.",
+            "en": "That's what I said. If I'd wanted your formula, I'd have taken it sixty years ago, just so you know. This is someone else's doing."
+          }
+        },
+        {
+          "from": "contact", "day": { "tr": "Bugün", "en": "Today" }, "time": "09:15",
+          "text": {
+            "tr": "Dedektife gidiyormuşsun, Kaan söyledi. Yazsın bana, ben karşıdayım.",
+            "en": "Kaan tells me you're off to a detective. Have them write to me. I'm right across the street."
+          }
+        }
+      ]
+    },
+    {
+      "id": "th-sinan", "kind": "chat", "contact": "sinan",
+      "history": [
+        {
+          "from": "owner", "day": { "tr": "Cuma", "en": "Friday" }, "time": "18:10",
+          "text": {
+            "tr": "Feride: Usta, ay sonu gidiyormuşsun. Bunu senden mi duyacaktım, Kaan'dan mı?",
+            "en": "Feride: Usta, I hear you're leaving at the end of the month. Was I meant to hear it from you, or from Kaan?"
+          }
+        },
+        {
+          "from": "contact", "time": "18:40",
+          "text": { "tr": "Söyleyecektim Feride Hanım. Yazdım, sildim.", "en": "I was going to tell you, Feride Hanım. I wrote it, then deleted it." }
+        },
+        {
+          "from": "owner", "day": { "tr": "Dün", "en": "Yesterday" }, "time": "21:00",
+          "text": {
+            "tr": "Feride: Pasajdaki kolonyayı kokladım usta. Bizim kolonya. Bunu kimse bilmezdi, bir sen bilirdin.",
+            "en": "Feride: I smelled the cologne in the arcade, Usta. It's ours. Nobody knew it but you."
+          }
+        },
+        {
+          "from": "contact", "time": "21:32",
+          "text": { "tr": "Otuz yıl. Otuz yılın sonunda bu mu.", "en": "Thirty years. Thirty years, and it ends like this." }
+        },
+        {
+          "from": "contact", "day": { "tr": "Bugün", "en": "Today" }, "time": "08:05",
+          "text": { "tr": "Dedektif yazarsa cevap veririm. Saklayacak bir şeyim yok.", "en": "If the detective writes, I'll answer. I've nothing to hide." }
+        }
+      ]
+    },
+    {
+      "id": "th-kaan", "kind": "chat", "contact": "kaan",
+      "history": [
+        {
+          "from": "contact", "day": { "tr": "22 Nisan", "en": "22 April" }, "time": "11:20",
+          "text": {
+            "tr": "Halacım [[satis-plani|satış planını]] dükkân telefonuna da attım! Altmışıncı yılda büyüyoruz! Bir okursan çok sevinirim!",
+            "en": "Auntie, I sent [[satis-plani|the sales plan]] to the shop phone too! We grow in our sixtieth year! I'd love it if you read it!"
+          }
+        },
+        {
+          "from": "owner", "time": "13:00",
+          "text": { "tr": "Feride: Okurum Kaan. Akşam.", "en": "Feride: I'll read it, Kaan. Tonight." }
+        },
+        {
+          "from": "contact", "day": { "tr": "Dün", "en": "Yesterday" }, "time": "21:50",
+          "text": {
+            "tr": "Halacım usta gidiyor, formül de onunla gidiyor! Ben demiştim!",
+            "en": "Auntie, Usta's leaving and the formula's leaving with him! I told you so!"
+          }
+        },
+        {
+          "from": "owner", "time": "22:05",
+          "text": { "tr": "Feride: Sus Kaan. Yarın dedektife gidiyorum.", "en": "Feride: Hush, Kaan. I'm going to a detective tomorrow." }
+        },
+        {
+          "from": "contact", "day": { "tr": "Bugün", "en": "Today" }, "time": "10:30",
+          "text": {
+            "tr": "Dedektif, kim okuyorsa! Her soruya açığım! Şeffaflık her şeydir!",
+            "en": "Detective, whoever's reading this! I'm open to every question! Transparency is everything!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "th-derya", "kind": "chat", "contact": "derya",
+      "history": [
+        {
+          "from": "contact", "day": { "tr": "18 Nisan", "en": "18 April" }, "time": "08:55",
+          "text": {
+            "tr": "Günaydın Feride Hanım. Anahtarı Kaan Bey'den almayı unuttum, dükkânı on dakika geç açacağım. Kusura bakmayın.",
+            "en": "Good morning, Feride Hanım. I forgot to get the key from Kaan, so I'll open ten minutes late. I'm so sorry."
+          }
+        },
+        {
+          "from": "owner", "time": "09:01",
+          "text": { "tr": "Feride: Olur kızım, acele etme.", "en": "Feride: That's fine, dear. No rush." }
+        },
+        {
+          "from": "contact", "day": { "tr": "Dün", "en": "Yesterday" }, "time": "22:15",
+          "text": {
+            "tr": "Feride Hanım, pasajdaki kolonyayı duydum. Çok üzüldüm. Benim bir şey yapmam gerekir mi?",
+            "en": "Feride Hanım, I heard about the cologne in the arcade. I'm so upset. Is there anything I should do?"
+          }
+        },
+        {
+          "from": "owner", "time": "22:30",
+          "text": { "tr": "Feride: Yarın telefonu dedektife bırakıyorum. Sana yazarsa anlat.", "en": "Feride: I'm leaving the phone with a detective tomorrow. If they write to you, tell them what you know." }
+        },
+        {
+          "from": "contact", "time": "22:34",
+          "text": { "tr": "Tamam. Ben ne bilirim ki ama... Yanlış bir şey mi yaptım?", "en": "OK. But what would I know... Did I do something wrong?" }
+        }
+      ]
+    },
+    {
+      "id": "th-levent", "kind": "chat", "contact": "levent",
+      "history": [
+        {
+          "from": "owner", "day": { "tr": "1 Nisan", "en": "1 April" }, "time": "10:00",
+          "text": {
+            "tr": "Feride: Levent Bey merhaba. Altmışıncı yıl için 100 ml'lik şişeden 600 tane. Kapağı altın olsun.",
+            "en": "Feride: Hello Levent. For the sixtieth year, 600 of the 100 ml bottles. Gold caps, please."
+          }
+        },
+        {
+          "from": "contact", "time": "10:20",
+          "text": {
+            "tr": "Feride Hanım'cığım, emriniz olur! Şişe benden, etiket benden. Siz yalnız kokuyu düşünün.",
+            "en": "Dear Feride Hanım, consider it done! Bottles from me, labels from me. You just think about the scent."
+          }
+        },
+        {
+          "from": "owner", "day": { "tr": "Cumartesi", "en": "Saturday" }, "time": "17:00",
+          "text": { "tr": "Feride: Şişeler ne zaman gelir?", "en": "Feride: When will the bottles arrive?" }
+        },
+        {
+          "from": "contact", "time": "17:45",
+          "text": {
+            "tr": "Salı kapınızdayım. Bu arada pasaja yeni bir kolonyacı açılmış, duydunuz mu? Rekabet iyidir, piyasayı canlandırır.",
+            "en": "I'll be at your door on Tuesday. By the way, a new cologne shop's opened in the arcade, did you hear? Competition's good, livens up the market."
+          }
+        }
+      ]
+    },
+    {
+      "id": "th-atolye", "kind": "archive", "contact": "atolye",
+      "history": [
+        {
+          "from": "owner", "day": { "tr": "3 Nisan", "en": "3 April" }, "time": "10:12",
+          "text": {
+            "tr": "Derya: Levent Bey merhaba. [[etiket-provasi|Etiket provası]] için içindekiler sayfasını atıyorum, oradan yazarsınız.",
+            "en": "Derya: Hello Levent. Here's the ingredients page for [[etiket-provasi|the label proof]], you can take it from there."
+          }
+        },
+        {
+          "from": "owner", "time": "10:12",
+          "text": { "tr": "[Fotoğraf · [[formul-defteri|formül defteri]], tek sayfa]", "en": "[Photo · [[formul-defteri|formula book]], one page]" }
+        },
+        {
+          "from": "contact", "time": "10:31",
+          "text": { "tr": "Aldım Derya Hanım, eline sağlık. Prova haftaya dükkânda.", "en": "Got it, Derya, thank you. The proof will be at the shop next week." }
+        },
+        {
+          "from": "contact", "day": { "tr": "8 Nisan", "en": "8 April" }, "time": "16:05",
+          "text": {
+            "tr": "Provayı tezgâha bıraktım. İçindekiler sayfadaki gibi, bir harfini değiştirmedim.",
+            "en": "Left the proof on the counter. The ingredients are just as on the page, I didn't change a letter."
+          }
+        },
+        {
+          "from": "owner", "time": "16:20",
+          "text": { "tr": "Derya: Çok teşekkürler Levent Bey.", "en": "Derya: Thank you so much, Levent." }
+        }
+      ]
+    },
+    {
+      "id": "th-grup", "kind": "group", "members": ["sinan", "kaan", "derya"],
+      "title": { "tr": "Mercanköşk · Ekip", "en": "Mercanköşk · Team" },
+      "history": [
+        {
+          "from": "owner", "day": { "tr": "10 Nisan", "en": "10 April" }, "time": "18:30",
+          "text": {
+            "tr": "Feride: Arkadaşlar, altmışıncı yıl kolonyası [[formul-defteri|formül defterine]] girdi. 5 Mayıs'ta raftayız. Kimse ağzını açmasın.",
+            "en": "Feride: Everyone, the sixtieth-year cologne is in [[formul-defteri|the formula book]]. We're on the shelf on 5 May. Not a word to anyone."
+          }
+        },
+        {
+          "from": "sinan", "time": "18:42",
+          "text": { "tr": "Son hâlini bugün verdim. Bir daha değişmez.", "en": "Gave it its final form today. It won't change again." }
+        },
+        {
+          "from": "kaan", "time": "18:45",
+          "text": { "tr": "Harika! Lansman videosu çekelim mi?!", "en": "Brilliant! Shall we shoot a launch video?!" }
+        },
+        {
+          "from": "sinan", "time": "18:50",
+          "text": { "tr": "Çekmeyin.", "en": "Don't." }
+        },
+        {
+          "from": "kaan", "day": { "tr": "22 Nisan", "en": "22 April" }, "time": "11:15",
+          "text": {
+            "tr": "Arkadaşlar [[satis-plani|satış planı]] hazır! Altmışıncı yıl, yeni pazarlar! Herkes okusun!",
+            "en": "Everyone, [[satis-plani|the sales plan]] is ready! Sixtieth year, new markets! Everyone read it!"
+          }
+        },
+        {
+          "from": "derya", "time": "11:30",
+          "text": { "tr": "Okudum Kaan Bey, çok güzel olmuş.", "en": "I read it, Kaan. It's really good." }
+        },
+        {
+          "from": "sinan", "time": "12:05",
+          "text": { "tr": "Okumadım.", "en": "Haven't read it." }
+        },
+        {
+          "from": "derya", "day": { "tr": "25 Nisan", "en": "25 April" }, "time": "09:10",
+          "text": {
+            "tr": "Günaydın. [[nisan-24-gecesi|Dün gece]] [[imalathane|imalathanenin]] ışığı açık kalmış, sabah ben kapattım.",
+            "en": "Good morning. The light in [[imalathane|the workshop]] was left on [[nisan-24-gecesi|last night]]. I switched it off this morning."
+          }
+        },
+        {
+          "from": "sinan", "time": "09:24",
+          "text": { "tr": "Ben yedide çıktım.", "en": "I left at seven." }
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "t-aysel", "contact": "aysel",
+      "title": { "tr": "Pasajdaki kolonya", "en": "The cologne in the arcade" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba, Kuytu Büro'dan yazıyorum, özel dedektifim.", "en": "Hello, Kuytu Büro here. I'm the private detective." },
+              "reply": [ { "tr": "Hoş geldin evladım. Feride söyledi, telefonu sana bırakmış. O telefonun sesini bütün çarşı tanır.", "en": "Welcome, dear. Feride told me she left you the phone. The whole bazaar knows that phone's ring." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Aysel Hanım, kopyayı ilk siz fark etmişsiniz.", "en": "Aysel Hanım, you were the first to notice the copy." },
+              "reply": [ { "tr": "Ben fark ettim tabii. Altmış yıldır o kokunun karşısında oturuyorum, burnum ezberledi.", "en": "Of course I did. I've sat across from that scent for sixty years. My nose knows it by heart." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Cumartesi [[yeni-dukkan|pasajdaki yeni dükkân]] açıldı. Girdim, bir kokladım: Feride'nin kolonyası. Hem de daha rafa çıkmamış olanı.",
+              "en": "On Saturday [[yeni-dukkan|the new shop in the arcade]] opened. I went in, took one sniff: Feride's cologne. And the one that isn't even on the shelf yet."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Çıkmamış kolonyanın kokusunu nereden bildiniz?", "en": "How did you know the scent of an unreleased cologne?" },
+              "reply": [ { "tr": "Benim burnum bilir evladım. Nereden bildiğimi şimdilik sorma.", "en": "My nose knows, dear. Don't ask me how just yet." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Kopya sizin dükkândan çıkmış olamaz mı?", "en": "Couldn't the copy have come from your shop?" },
+              "reply": [ { "tr": "Benim dükkânımdan mı? Formülünüzü isteseydim altmış yıl önce alırdım evladım.", "en": "From mine? If I'd wanted your formula, dear, I'd have taken it sixty years ago." } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Sonra yine yazarım.", "en": "I'll write again later." },
+              "reply": [ { "tr": "Yaz evladım, ben tezgâhtayım.", "en": "Do, dear. I'm at my counter." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Bak, [[karsi-dukkan|karşı dükkân]] benim. Kopya benim rafımda değil, pasajda. Haberi Feride'ye veren de benim. Hırsız olsam susardım.",
+              "en": "Look, [[karsi-dukkan|the shop across the street]] is mine. The copy isn't on my shelf, it's in the arcade. And I'm the one who told Feride. If I were the thief, I'd have kept quiet."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Pasajdaki dükkânı kim açtı, biliyor musunuz?", "en": "Do you know who opened the arcade shop?" },
+              "reply": [ { "tr": "Üç ortak diyorlar. İkisini tanımam. Üçüncüsünü kimse söylemiyor.", "en": "Three partners, they say. Two I don't know. The third, nobody will name." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Sizce kim yaptı?", "en": "Who do you think did it?" },
+              "reply": [ { "tr": "Ben dedikodu yapmam. Ama o kokuyu dışarı çıkaran, içeriyi bilen biridir.", "en": "I don't gossip. But whoever let that scent out knows the inside of that shop." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Feride'nin aklı ustada, biliyorum. Ama [[sinan|Sinan]]'ı otuz yıldır tanırım; o adam kendi kolonyasının adını bile kimseye söylemez.",
+              "en": "Feride suspects Usta, I know. But I've known [[sinan|Sinan]] thirty years. That man won't even tell you the name of his own cologne."
+            }
+          ],
+          "unlocks": [ { "lead": "l-sinan" } ]
+        }
+      ]
+    },
+    {
+      "id": "t-sinan", "contact": "sinan",
+      "title": { "tr": "Ayrılık", "en": "Leaving" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba, Kuytu Büro'dan yazıyorum. Telefon bende.", "en": "Hello, Kuytu Büro here. I have the phone." },
+              "reply": [ { "tr": "Biliyorum. Sorun.", "en": "I know. Ask." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Sinan Usta, ay sonu ayrılıyormuşsunuz.", "en": "Sinan Usta, I hear you're leaving this month." },
+              "reply": [ { "tr": "Ayrılıyorum. Artık herkes biliyor.", "en": "I am. Everyone knows now." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Otuz yıldır [[imalathane|imalathanedeyim]]. Kopya çıkınca akla ilk ben gelirim, biliyorum. Feride Hanım'a kızmıyorum. Kırıldım, o kadar.",
+              "en": "Thirty years I've been in [[imalathane|the workshop]]. When a copy turns up, I'm the first one people think of. I'm not angry with Feride Hanım. Just hurt."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Neden ayrılıyorsunuz?", "en": "Why are you leaving?" },
+              "reply": [ { "tr": "Yoruldum.", "en": "I'm tired." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Urla'da kendi dükkânınızı mı açacaksınız?", "en": "Are you opening your own shop in Urla?" },
+              "reply": [ { "tr": "Dükkân mı? Bahçem var orada. Domates.", "en": "A shop? I've a garden there. Tomatoes." } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Şimdilik bu kadar, sonra yazarım.", "en": "That's all for now, I'll write later." },
+              "reply": [ { "tr": "Peki.", "en": "Fine." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[emeklilik|Emekliliğim]] üç yıl önce geldi. Feride Hanım yalnız kalmasın diye kaldım. Ay sonu Urla'ya gidiyorum.",
+              "en": "My [[emeklilik|retirement]] came three years ago. I stayed so Feride Hanım wouldn't be on her own. At the end of the month I go to Urla."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Formül nerede duruyor?", "en": "Where is the formula kept?" },
+              "reply": [ { "tr": "Defterde. Defter de kasada.", "en": "In the book. And the book's in the safe." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Formülü sizden başka kim bilir?", "en": "Who else knows the formula?" },
+              "reply": [ { "tr": "Tam hâlini kimse. Feride Hanım bile değil.", "en": "The whole of it? Nobody. Not even Feride Hanım." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[formul-defteri|Formül defteri]] [[kasa|kasada]] durur. Bir anahtar bende, biri Feride Hanım'da. Kasa kırılmadı.",
+              "en": "[[formul-defteri|The formula book]] stays in [[kasa|the safe]]. One key is mine, one is Feride Hanım's. The safe wasn't forced."
+            }
+          ],
+          "unlocks": [ { "lead": "l-lavanta" } ]
+        }
+      ]
+    },
+    {
+      "id": "t-sinan-lavanta", "contact": "sinan",
+      "title": { "tr": "Lavanta", "en": "Lavender" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Lavantayı siz mi çıkardınız?", "en": "Did you take the lavender out?" },
+              "reply": [ { "tr": "Ben çıkardım. Ağır geldi, ikindiyi bastırıyordu.", "en": "I did. Too heavy. It smothered the afternoon in it." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Yani kopyadaki sizin formülünüz değil mi?", "en": "So the copy isn't your formula?" },
+              "reply": [ { "tr": "Benim. Ama eskisi.", "en": "It's mine. The old one." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Kopyada [[lavanta]] varsa, biri eski listeyi almış. Son hâlinde lavanta yok.",
+              "en": "If the copy has [[lavanta|lavender]] in it, someone took the old list. The final version has none."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Ne zaman değiştirdiniz?", "en": "When did you change it?" },
+              "reply": [ { "tr": "Yazdım. Ben aklımda tutmam, yazarım.", "en": "I wrote it down. I don't keep things in my head, I write them." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Yerine ne koydunuz?", "en": "What did you put in instead?" },
+              "reply": [ { "tr": "Onu da yazdım.", "en": "Wrote that down too." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Dükkân telefonunda Notlar'a yazdım, şifreyle. Şifre ilk kolonyamızın adı. Feride Hanım bilir. Bilmiyorsa dükkânın tarihini unutmuş demektir.",
+              "en": "In Notes on the shop phone, with a password. The password is the name of our first cologne. Feride Hanım knows it. If she doesn't, she's forgotten her own shop's history."
+            }
+          ],
+          "unlocks": [ { "lead": "l-tarih" }, { "lead": "l-sifre" } ]
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Eski listeyi kim görmüş olabilir?", "en": "Who could have seen the old list?" },
+              "reply": [ { "tr": "Defter elden ele dolaşmaz.", "en": "That book doesn't get passed around." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Defteri kimseye verdiniz mi?", "en": "Did you ever hand the book to anyone?" },
+              "reply": [ { "tr": "Vermedim. Açtığım oldu.", "en": "Never handed it over. I've opened it for people." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Eski listeyi gören, ben değiştirmeden önce görmüştür. Sonra baksa lavantanın üstünü çizili görürdü.",
+              "en": "Whoever saw the old list saw it before I changed it. Any later, and they'd have seen the lavender crossed out."
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    },
+    {
+      "id": "t-kaan", "contact": "kaan",
+      "title": { "tr": "Büyüme", "en": "Growth" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba Kaan, Kuytu Büro'dan yazıyorum.", "en": "Hi Kaan, I'm writing from Kuytu Büro." },
+              "reply": [ { "tr": "Merhaba! Nihayet! Halama dedektifi ben önerdim!", "en": "Hi! Finally! The detective was my idea!" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Kaan, mesajını okudum. Sorularım var.", "en": "Kaan, I read your message. I have questions." },
+              "reply": [ { "tr": "Harika! Sorun! Saklayacak hiçbir şeyim yok!", "en": "Great! Ask away! I've got nothing to hide!" } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Bence durum net! [[sinan|Usta]] ay sonu gidiyor, formül pasajda çıkıyor! Ben bunda tesadüf görmüyorum!",
+              "en": "I think it's obvious! [[sinan|Usta]] leaves at the end of the month and the formula turns up in the arcade! I don't see a coincidence!"
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Satış planında ne var?", "en": "What's in the sales plan?" },
+              "reply": [ { "tr": "Büyüme! İnternetten satış, otellere koku, yeni şube!", "en": "Growth! Online sales, scents for hotels, a new branch!" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Sinan Usta'dan neden bu kadar eminsin?", "en": "Why are you so sure about Sinan Usta?" },
+              "reply": [ { "tr": "Gidiyor! Giden adamın kaybedecek neyi var?", "en": "He's leaving! What's a man on his way out got to lose?" } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Sonra yazarım Kaan.", "en": "I'll write later, Kaan." },
+              "reply": [ { "tr": "Tamam! Ama çok geç kalmayın!", "en": "OK! But don't leave it too long!" } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[satis-plani|Satış planı]] hazır! Altmışıncı yılda Mercanköşk'ü büyütmek istiyorum! Halam ve usta \"yavaş\" diyor, ben \"şimdi\" diyorum!",
+              "en": "[[satis-plani|The sales plan]] is ready! I want Mercanköşk to grow in its sixtieth year! Auntie and Usta say \"slowly\", I say \"now\"!"
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Planında formülü satmak da var mı?", "en": "Does your plan include selling the formula?" },
+              "reply": [ { "tr": "Satmak değil, lisans! Büyük firmalar böyle büyür!", "en": "Not selling, licensing! That's how big firms grow!" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Bu planı kimler gördü?", "en": "Who has seen this plan?" },
+              "reply": [ { "tr": "Herkes! Gruba attım! Usta okumadı bile!", "en": "Everyone! I posted it in the group! Usta didn't even read it!" } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Ama kimseye formül vermedim! Ben satıştan anlarım, koku ustanın işi!",
+              "en": "But I never gave anyone the formula! Sales is my thing, scent is Usta's!"
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    },
+    {
+      "id": "t-kaan-gece", "contact": "kaan",
+      "title": { "tr": "24 Nisan gecesi", "en": "The night of 24 April" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Gece dükkânda ne yapıyordun?", "en": "What were you doing at the shop that night?" },
+              "reply": [ { "tr": "Hazırlık! Gizli bir proje!", "en": "Preparations! A secret project!" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Yanında kim vardı?", "en": "Who was with you?" },
+              "reply": [ { "tr": "Söylersem halam beni evlatlıktan reddeder!", "en": "If I tell you, Auntie will disown me!" } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[nisan-24-gecesi|24 Nisan gecesi]] [[imalathane|imalathanedeydim]], evet! Yalnız değildim! Halama sürpriz olacaktı, kimseye söylemedim!",
+              "en": "On [[nisan-24-gecesi|the night of 24 April]] I was in [[imalathane|the workshop]], yes! Not alone! It was going to be a surprise for Auntie, so I told no one!"
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Defteri açtın mı?", "en": "Did you open the book?" },
+              "reply": [ { "tr": "Açtım! Ama formül için değil!", "en": "I did! But not for the formula!" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Kasayı nasıl açtın?", "en": "How did you open the safe?" },
+              "reply": [ { "tr": "Halamın anahtarı takvimin arkasında durur! Herkes bilir!", "en": "Auntie's key hangs behind the calendar! Everyone knows!" } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[formul-defteri|Formül defterinin]] 1964'ten kalma ilk sayfasını çektik, sergide duracaktı! Altmışıncı yıl sayfası da açıktı, üstü çizili bir şeyler vardı, okumadım bile!",
+              "en": "We photographed the first page of [[formul-defteri|the formula book]], from 1964, for the display! The sixtieth-year page was open too, something was crossed out, I didn't even read it!"
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Sergiyi kiminle hazırlıyordun?", "en": "Who were you putting the display together with?" },
+              "reply": [ { "tr": "Peki! Söylüyorum!", "en": "Fine! I'll tell you!" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Söylemezsen şüpheli sen kalırsın.", "en": "If you don't say, you stay the suspect." },
+              "reply": [ { "tr": "Tamam, tamam! Söylüyorum!", "en": "OK, OK! I'm telling you!" } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[aysel|Aysel Hanım]]'la! Altmışıncı yılda iki dükkânın [[ortak-sergi|ortak sergisi]]! Altmış yıllık rekabet tek vitrinde! Harika fikir değil mi?!",
+              "en": "With [[aysel|Aysel Hanım]]! [[ortak-sergi|A joint exhibition]] of both shops for the sixtieth year! Sixty years of rivalry in one window! Isn't that a brilliant idea?!"
+            }
+          ],
+          "unlocks": [ { "lead": "l-aysel-sergi" } ]
+        }
+      ]
+    },
+    {
+      "id": "t-derya", "contact": "derya",
+      "title": { "tr": "Tezgâh", "en": "The counter" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba Derya, Kuytu Büro'dan yazıyorum.", "en": "Hi Derya, I'm writing from Kuytu Büro." },
+              "reply": [ { "tr": "Merhaba. Feride Hanım söylemişti. Ben bir şey mi yaptım?", "en": "Hello. Feride Hanım said you would. Have I done something?" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Derya, birkaç sorum olacak.", "en": "Derya, I've got a few questions." },
+              "reply": [ { "tr": "Tabii, sorun. Yalnız ben pek bir şey bilmiyorum, kusura bakmayın.", "en": "Of course, go ahead. I don't really know much though, sorry." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Ben tezgâha bakıyorum, bir de siparişlere. [[imalathane|İmalathaneye]] pek girmem, usta sevmez.",
+              "en": "I look after the counter, and the orders. I hardly ever go into [[imalathane|the workshop]]. Usta doesn't like it."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Yeni kolonyada senin işin ne?", "en": "What's your part in the new cologne?" },
+              "reply": [ { "tr": "Şişeler, kutular, etiketler. Gelen gideni ben takip ederim.", "en": "Bottles, boxes, labels. I keep track of what comes and goes." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Şişeleri kim getiriyor?", "en": "Who brings the bottles?" },
+              "reply": [ { "tr": "Levent Bey. Şişe de etiket de ondan.", "en": "Levent. Bottles and labels both come from him." } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Sonra yazarım.", "en": "I'll write later." },
+              "reply": [ { "tr": "Peki, buradayım.", "en": "All right, I'm here." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Şişeleri ve etiketleri [[levent|Levent Bey]] getiriyor. [[etiket-provasi|Etiket provası]] da tezgâhta duruyor. Fotoğrafını şimdi attım, Albüm'e düşmüştür.",
+              "en": "[[levent|Levent]] brings the bottles and labels. [[etiket-provasi|The label proof]] is here on the counter. I've just sent a photo of it, it should be in the Album."
+            }
+          ],
+          "unlocks": [ { "contact": "levent" }, { "album": "al-etiket" }, { "lead": "l-levent" } ]
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Pasajdaki kolonyayı duyunca ne düşündün?", "en": "What did you think when you heard about the copy?" },
+              "reply": [ { "tr": "Çok korktum. Neden korktuğumu bilmiyorum.", "en": "I got so scared. I don't know why." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Sence formül nasıl dışarı çıktı?", "en": "How do you think the formula got out?" },
+              "reply": [ { "tr": "Bilmiyorum. Gerçekten bilmiyorum.", "en": "I don't know. I really don't." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Feride Hanım ustadan şüpheleniyor. Ama usta yapmaz. Ben... bilmiyorum. Yanlış bir şey mi yaptım?",
+              "en": "Feride Hanım suspects Usta. But Usta wouldn't. I... I don't know. Did I do something wrong?"
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    },
+    {
+      "id": "t-derya-son", "contact": "derya",
+      "title": { "tr": "3 Nisan", "en": "3 April" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Sayfanın fotoğrafını sen mi gönderdin?", "en": "Did you send the photo of the page?" },
+              "reply": [ { "tr": "Ben gönderdim.", "en": "I did." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Kimseyi suçlamıyorum Derya. Anlat.", "en": "I'm not blaming anyone, Derya. Tell me." },
+              "reply": [ { "tr": "Peki. Anlatayım.", "en": "All right. I'll tell you." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[nisan-03|3 Nisan]]'da Levent Bey aradı, etiket için içindekiler lazım dedi. Usta defteri açtı, \"listeyi yaz\" dedi. Ben yazmadım, sayfanın fotoğrafını çektim. Çabuk olsun diye.",
+              "en": "On [[nisan-03|3 April]] Levent rang and said he needed the ingredients for the label. Usta opened the book and said \"write out the list\". I didn't write it. I took a photo of the page. To be quick."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Sayfada yalnız içindekiler mi vardı?", "en": "Was it only the ingredients on that page?" },
+              "reply": [ { "tr": "Hayır. Miktarlar da vardı. Hepsi.", "en": "No. The amounts were there too. All of it." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Neden kimseye söylemedin?", "en": "Why didn't you tell anyone?" },
+              "reply": [ { "tr": "Pasajdaki kolonyayı duyunca anladım. Korktum.", "en": "When I heard about the arcade cologne, I understood. I got scared." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Bütün sayfayı attım, miktarlarıyla. Levent Bey \"bir harfini değiştirmedim\" dedi, ben de sevindim. Yanlış mı yaptım?",
+              "en": "I sent the whole page, amounts and all. Levent said \"I didn't change a letter\", and I was pleased. Was that wrong of me?"
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Sonra yeni listeyi Levent Bey'e gönderdin mi?", "en": "Did you send Levent the new list later?" },
+              "reply": [ { "tr": "Göndermedim. Feride Hanım \"etiketi en son basarız\" dedi.", "en": "No. Feride Hanım said \"we'll print the label last\"." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Feride Hanım'a kendin söyler misin?", "en": "Will you tell Feride Hanım yourself?" },
+              "reply": [ { "tr": "Söylerim. Ama siz de raporda yazın, ben kaçamayayım.", "en": "I will. But put it in your report too, so I can't back out." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Yani Levent Bey'in elindeki liste eski. [[lavanta|Lavantalı]] olan. Usta sonra değiştirdi, Levent Bey'in haberi yok.",
+              "en": "So the list Levent has is the old one. The one with [[lavanta|lavender]]. Usta changed it afterwards, and Levent never heard."
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    },
+    {
+      "id": "t-levent", "contact": "levent",
+      "title": { "tr": "Şişeler", "en": "Bottles" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba, Kuytu Büro'dan yazıyorum. Dükkân telefonu bende.", "en": "Hello, Kuytu Büro here. I have the shop's phone." },
+              "reply": [ { "tr": "Aa merhabalar! Feride Hanım bahsetti. Ne kötü iş, değil mi? Buyurun canım.", "en": "Oh, hello there! Feride Hanım mentioned you. Nasty business, isn't it? Go ahead, my friend." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Levent Bey, Mercanköşk'ün şişeleri sizden mi?", "en": "Levent, are Mercanköşk's bottles yours?" },
+              "reply": [ { "tr": "Yirmi yıldır! Feride Hanım'ın şişeleri benden sorulur.", "en": "For twenty years! Feride Hanım's bottles are my responsibility." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Ben şişeciyim, yanında etiket de basarım. Altmışıncı yıl şişeleri Salı kapıda.",
+              "en": "I'm a bottle man, and I print labels on the side. The sixtieth-year bottles arrive on Tuesday."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Etikete içindekileri nereden yazıyorsunuz?", "en": "Where do you get the ingredients for the label?" },
+              "reply": [ { "tr": "Aman efendim, metni dükkân kendisi dizer. Bana basmak kalır.", "en": "Oh, the shop sets the text itself. All I do is print it." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Formülü hiç gördünüz mü?", "en": "Have you ever seen the formula?" },
+              "reply": [ { "tr": "Ben mi? Ne münasebet! Ben şişeden anlarım.", "en": "Me? Heavens, no! Bottles are what I know." } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Sonra yazarım.", "en": "I'll write later." },
+              "reply": [ { "tr": "Ne zaman isterseniz canım.", "en": "Whenever you like, my friend." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Bana yalnız şişe ölçüsü gelir, içindekileri hiç görmem. Sırrınız bende değil, içiniz rahat olsun.",
+              "en": "All I'm ever sent is the bottle size. I never see the ingredients. Your secret isn't with me, rest easy."
+            }
+          ],
+          "unlocks": [ { "lead": "l-etiket" } ]
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Pasajdaki yeni dükkânı biliyor musunuz?", "en": "Do you know the new shop in the arcade?" },
+              "reply": [ { "tr": "Duydum tabii! Kemeraltı'nda her şey duyulur.", "en": "I've heard, of course! Everything gets heard in Kemeraltı." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Kopyayı kim yapmış olabilir sizce?", "en": "Who do you think made the copy?" },
+              "reply": [ { "tr": "Valla bilemem. Usta gidiyormuş diyorlar, ama ben dedikoduya girmem.", "en": "Honestly, couldn't say. They say Usta's leaving, but I don't do gossip." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[yeni-dukkan|Pasajdaki yeni dükkân]] güzel olmuş ama, hakkını yemeyelim. Rekabet iyidir, piyasa canlanır.",
+              "en": "Mind you, [[yeni-dukkan|the new shop in the arcade]] is lovely, credit where it's due. Competition's good, it livens up the market."
+            }
+          ],
+          "unlocks": [ { "lead": "l-levent-ara" } ]
+        }
+      ]
+    },
+    {
+      "id": "t-levent-son", "contact": "levent",
+      "title": { "tr": "Pasaj", "en": "The arcade" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "İçindekileri hiç görmediğinizi söylemiştiniz.", "en": "You said you never see the ingredients." },
+              "reply": [ { "tr": "Söyledim. Doğru değildi.", "en": "I did. It wasn't true." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Derya size bütün sayfayı göndermiş.", "en": "Derya sent you the whole page." },
+              "reply": [ { "tr": "Gönderdi. Kızcağız iyi niyetliydi, onu karıştırmayın.", "en": "She did. The poor girl meant well. Leave her out of it." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Pasajdaki dükkânın üç ortağından biriyim. Adım geçmesin istedim. Feride Hanım'a şişe satan adamın rakipte payı olur mu?",
+              "en": "I'm one of the three partners in the arcade shop. I wanted my name kept out of it. Should the man who sells Feride Hanım her bottles have a stake in her rival?"
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Listeyi Çakıltaşı'na siz mi verdiniz?", "en": "Did you give the list to Çakıltaşı?" },
+              "reply": [ { "tr": "Verdim. Ortaklar \"Kemeraltı kokusu\" istiyordu.", "en": "I did. The partners wanted \"the scent of Kemeraltı\"." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Neden yaptınız?", "en": "Why did you do it?" },
+              "reply": [ { "tr": "Para. Başka bir şey desem yalan olur.", "en": "Money. Anything else would be a lie." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[ortaklik-payi|Ortaklık payım]] küçüktü. Dükkân tutarsa büyüyecekti. Sayfayı [[yeni-dukkan|pasajdaki yeni dükkâna]] ben götürdüm.",
+              "en": "My [[ortaklik-payi|partnership stake]] was small. If the shop took off, it would grow. I'm the one who took the page to [[yeni-dukkan|the new shop in the arcade]]."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Formülün değiştiğini biliyor muydunuz?", "en": "Did you know the formula had changed?" },
+              "reply": [ { "tr": "Hayır. Hangi değişiklik?", "en": "No. What change?" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Kopyanız ağır olmuş, biliyor musunuz?", "en": "Your copy came out heavy, you know." },
+              "reply": [ { "tr": "Ağır mı? Bizimkiler \"tam Mercanköşk\" dedi.", "en": "Heavy? My partners said \"pure Mercanköşk\"." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[lavanta|Lavanta]] mı çıktı? Demek elimdeki liste eskiymiş. Altmış yıllık dükkânı kopyalayayım derken eskisini kopyalamışım.",
+              "en": "The [[lavanta|lavender]] came out? So my list was the old one. I set out to copy a sixty-year-old shop and copied last month's version."
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    }
+  ],
+  "asks": [
+    {
+      "contact": "sinan", "keyword": "lavanta",
+      "question": { "tr": "Pasajdaki kolonyada lavanta varmış. Ne dersiniz?", "en": "The arcade cologne has lavender in it. What do you say?" },
+      "requires": { "opened": "al-cakil" },
+      "earlyReply": [ { "tr": "Lavanta mı? Önce o şişeye bir bakın, sonra sorun.", "en": "Lavender? Take a look at that bottle first, then ask me." } ],
+      "reply": [
+        { "tr": "Lavanta mı var?", "en": "It has lavender?" },
+        { "tr": "Bizim kolonyada lavanta yok. Ben çıkardım.", "en": "There's no lavender in ours. I took it out." }
+      ],
+      "startsTopic": "t-sinan-lavanta"
+    },
+    {
+      "contact": "sinan", "keyword": "etiket-provasi",
+      "question": { "tr": "Etiket provasını gördünüz mü?", "en": "Have you seen the label proof?" },
+      "reply": [
+        { "tr": "Gördüm. Üstünde hâlâ lavanta yazıyor. Düzelttirecektik.", "en": "I have. It still says lavender. We were going to get it fixed." },
+        { "tr": "Etiket için içindekileri ilk [[nisan-03|3 Nisan]]'da istediler. Defteri ben açtım, [[derya|Derya]]'ya \"listeyi yaz\" dedim. Yazdı mı, çekti mi, bilmem.", "en": "They first asked for the ingredients for the label [[nisan-03|on 3 April]]. I opened the book and told [[derya|Derya]] \"write out the list\". Whether she wrote it or took a picture, I couldn't say." }
+      ]
+    },
+    {
+      "contact": "sinan", "keyword": "kasa",
+      "question": { "tr": "Kasayı başka kim açabilir?", "en": "Who else could open the safe?" },
+      "reply": [ { "tr": "Feride Hanım'ın anahtarı takvimin arkasında asılı durur. Kendisi saklıyor sanır. Dükkânda bilmeyen yok.", "en": "Feride Hanım's key hangs behind the calendar. She thinks it's hidden. Everyone in the shop knows." } ]
+    },
+    {
+      "contact": "sinan", "keyword": "mersin-yapragi",
+      "question": { "tr": "Mersin yaprağını neden seçtiniz?", "en": "Why did you choose myrtle leaf?" },
+      "reply": [ { "tr": "Urla'dan, kendi bahçemden. Giderken bir şey bırakayım dedim.", "en": "It's from Urla, my own garden. I wanted to leave something behind when I go." } ]
+    },
+    {
+      "contact": "sinan", "keyword": "yaz-ikindisi",
+      "question": { "tr": "Yaz İkindisi nasıl bir kolonyaydı?", "en": "What was Yaz İkindisi like?" },
+      "reply": [ { "tr": "Benim ustamın kolonyası. Şifreyi bulmuşsunuz demek. Notu okuyun, ne zaman ne değişti, orada yazıyor.", "en": "My own master's cologne. So you found the password. Read the note. What changed and when, it's all there." } ]
+    },
+    {
+      "contact": "sinan", "keyword": "nisan-24-gecesi",
+      "reply": [ { "tr": "Ben yedide çıktım, ışığı kapattım. Sonrasını bilmem.", "en": "I left at seven and switched the light off. After that, I couldn't say." } ]
+    },
+    {
+      "contact": "sinan", "keyword": "kaan",
+      "reply": [ { "tr": "İyi çocuk. Çok konuşur.", "en": "Good lad. Talks a lot." } ]
+    },
+    {
+      "contact": "kaan", "keyword": "nisan-24-gecesi",
+      "question": { "tr": "24 Nisan gecesi dükkânda ışık yanıyormuş.", "en": "The shop light was on, on the night of 24 April." },
+      "reply": [
+        { "tr": "O fotoğrafı lokantacı mı attı?! Pes!", "en": "Did the restaurant guy send that photo?! Unbelievable!" },
+        { "tr": "Tamam! Oradaydım! Ama sandığınız gibi değil!", "en": "OK! I was there! But it's not what you think!" }
+      ],
+      "startsTopic": "t-kaan-gece"
+    },
+    {
+      "contact": "kaan", "keyword": "satis-plani",
+      "question": { "tr": "Satış planındaki lisans fikrini kimler duydu?", "en": "Who has heard about the licensing idea in your plan?" },
+      "reply": [ { "tr": "Lisans ana fikir değil! Asıl fikir internet! Usta \"formül satılmaz\" dedi, halam da ona hak verdi! Plan rafta yani!", "en": "Licensing isn't the main idea! The main idea is online! Usta said \"a formula is not for sale\" and Auntie agreed! So the plan's on the shelf!" } ]
+    },
+    {
+      "contact": "kaan", "keyword": "emeklilik",
+      "question": { "tr": "Sinan Usta emekli oluyormuş, biliyor muydun?", "en": "Did you know Sinan Usta is retiring?" },
+      "reply": [ { "tr": "Emekli mi?! Ben Urla'da dükkân açacak sandım! Bahçe mi? Hmm! Bunu bir düşüneyim!", "en": "Retiring?! I thought he was opening a shop in Urla! A garden? Hmm! Let me think about that!" } ]
+    },
+    {
+      "contact": "kaan", "keyword": "levent",
+      "reply": [ { "tr": "Levent Bey! Şişelerin kralı! Halam onsuz kapak bile seçmez!", "en": "Levent! King of bottles! Auntie won't even pick a cap without him!" } ]
+    },
+    {
+      "contact": "kaan", "keyword": "kasa",
+      "question": { "tr": "Kasanın anahtarı sende var mı?", "en": "Do you have a key to the safe?" },
+      "reply": [ { "tr": "Bende yok! Ama halamın anahtarı takvimin arkasında! Söylediğimi söylemeyin!", "en": "Not me! But Auntie's key is behind the calendar! Don't say I told you!" } ]
+    },
+    {
+      "contact": "derya", "keyword": "etiket-provasi",
+      "question": { "tr": "Etiket provasının metnini Levent Bey'e kim gönderdi?", "en": "Who sent Levent the text for the label proof?" },
+      "requires": { "topicDone": "t-levent" },
+      "earlyReply": [ { "tr": "Prova tezgâhta duruyor. Fotoğrafı Albüm'de. Başka bir şey mi lazım?", "en": "The proof is on the counter. The photo's in the Album. Do you need something else?" } ],
+      "reply": [
+        { "tr": "Atölyeye dükkân telefonundan yazarız ama numarası ayrı, Levent Bey'in kendi numarası değil. Mesajlar'da eski sohbetlerde durur.", "en": "We text the print shop from the shop phone, but it's a different number from Levent Bey's own. It's with the old chats in Messages." },
+        { "tr": "Ben... Bakın oraya. Yanlış mı yaptım bilmiyorum.", "en": "I... Look there. I don't know if I did something wrong." }
+      ],
+      "unlocks": [ { "thread": "th-atolye" }, { "lead": "l-atolye" } ]
+    },
+    {
+      "contact": "derya", "keyword": "nisan-03",
+      "question": { "tr": "3 Nisan'da ne oldu, Derya?", "en": "What happened on 3 April, Derya?" },
+      "requires": { "opened": "th-atolye" },
+      "earlyReply": [ { "tr": "3 Nisan mı? Hatırlamıyorum, kusura bakmayın.", "en": "3 April? I don't remember, I'm sorry." } ],
+      "reply": [
+        { "tr": "Atölyedeki yazışmayı gördünüz.", "en": "You've seen the print shop messages." },
+        { "tr": "Ben attım. Özür dilerim.", "en": "I sent it. I'm sorry." }
+      ],
+      "startsTopic": "t-derya-son"
+    },
+    {
+      "contact": "derya", "keyword": "nisan-24-gecesi",
+      "reply": [ { "tr": "Sabah imalathanede ışık açıktı, ben kapattım. Gruba da yazdım. Kim açtı bilmiyorum.", "en": "The workshop light was on in the morning, I switched it off. I posted it in the group too. I don't know who left it on." } ]
+    },
+    {
+      "contact": "derya", "keyword": "kasa",
+      "question": { "tr": "Kasayı hiç açtın mı?", "en": "Have you ever opened the safe?" },
+      "reply": [ { "tr": "Hayır, ben açamam. Defteri hep usta çıkarır.", "en": "No, I couldn't. Usta always takes the book out." } ]
+    },
+    {
+      "contact": "derya", "keyword": "levent",
+      "reply": [ { "tr": "Levent Bey çok kibar. Her gelişinde lokum getirir.", "en": "Levent's very kind. He brings Turkish delight every time." } ]
+    },
+    {
+      "contact": "levent", "keyword": "ortaklik-payi",
+      "question": { "tr": "Çakıltaşı'nda ortaklık payınız varmış.", "en": "You have a partnership stake in Çakıltaşı." },
+      "requires": { "opened": "th-atolye" },
+      "earlyReply": [ { "tr": "Küçük bir yatırım canım, ne var bunda? Herkes bir yere para koyar.", "en": "A small investment, my friend, what of it? Everyone puts money somewhere." } ],
+      "reply": [
+        { "tr": "Atölyedeki yazışmayı okumuşsunuz demek.", "en": "So you've read the print shop messages." },
+        { "tr": "Peki. Saklamayayım artık.", "en": "Fine. No point hiding it now." }
+      ],
+      "startsTopic": "t-levent-son"
+    },
+    {
+      "contact": "levent", "keyword": "etiket-provasi",
+      "question": { "tr": "Etiket provasını siz mi bastınız?", "en": "Did you print the label proof?" },
+      "reply": [ { "tr": "Ben bastım tabii. Metni dükkân verir, ben makineye koyarım. Okumam bile.", "en": "I did, of course. The shop gives the text, I feed it into the machine. Don't even read it." } ]
+    },
+    {
+      "contact": "levent", "keyword": "lavanta",
+      "reply": [ { "tr": "Lavanta mı? Ben şişeciyim canım, koku bana uzak.", "en": "Lavender? I'm a bottle man, my friend. Scents are beyond me." } ]
+    },
+    {
+      "contact": "aysel", "keyword": "ortak-sergi",
+      "question": { "tr": "Kaan'la ortak sergi hazırlıyormuşsunuz.", "en": "I hear you and Kaan are preparing a joint exhibition." },
+      "reply": [
+        { "tr": "Söyledi demek. O çocuğun ağzında bakla ıslanmaz.", "en": "So he told you. That boy can't keep a thing to himself." },
+        { "tr": "Evet evladım. Perşembe gecesi imalathanedeydik. Feride'nin yeni kolonyasını orada kokladım; pasajdakini ondan tanıdım. Ama pasajdaki ağırdı, sanki fazladan bir şey konmuş.", "en": "Yes, dear. Thursday night we were in the workshop. That's where I smelled Feride's new cologne, and how I knew the arcade one. But the arcade one was heavier, as if something extra had gone in." }
+      ]
+    },
+    {
+      "contact": "aysel", "keyword": "yaz-ikindisi",
+      "question": { "tr": "Yaz İkindisi'ni hatırlıyor musunuz?", "en": "Do you remember Yaz İkindisi?" },
+      "reply": [ { "tr": "Hatırlamaz olur muyum! Feride'nin babasının ilk kolonyası. Annem de gizli gizli ondan alırdı, bizim dükkân varken.", "en": "How could I forget! Feride's father's very first cologne. My mother used to buy it on the sly, with our own shop right there." } ]
+    },
+    {
+      "contact": "aysel", "keyword": "lavanta",
+      "question": { "tr": "Pasajdaki kolonyada lavanta var mıydı?", "en": "Was there lavender in the arcade cologne?" },
+      "reply": [ { "tr": "Vardı, burnum hemen aldı. Feride'nin kolonyasına lavanta yakışmaz evladım, ağır gelir.", "en": "There was, my nose caught it at once. Lavender doesn't suit Feride's cologne, dear. Too heavy." } ]
+    },
+    {
+      "contact": "aysel", "keyword": "levent",
+      "reply": [ { "tr": "Şişeci Levent mi? Bana da satmak istedi, almadım. Fazla güler o adam.", "en": "Levent the bottle man? He tried to sell to me too. I said no. That man smiles too much." } ]
+    },
+    {
+      "contact": "aysel", "keyword": "kaan",
+      "reply": [ { "tr": "Feride'nin yeğeni. Telaşlı ama kalbi temiz. Fazlasını ondan dinle.", "en": "Feride's nephew. Restless, but a good heart. Hear the rest from him." } ]
+    }
+  ],
+  "album": [
+    {
+      "id": "al-defter-0304", "kind": "illustration", "image": "defter-3-nisan.png",
+      "date": "03.04 · 10:10",
+      "place": { "tr": "Dükkân, kasanın üstü", "en": "The shop, on top of the safe" },
+      "alt": {
+        "tr": "Açık eski bir defterin tek sayfası, el yazısıyla bir liste ve yanında rakamlar. Sayfanın kenarında bir kalem duruyor.",
+        "en": "A single page of an old open notebook: a handwritten list with figures beside it. A pen lies at the edge of the page."
+      },
+      "caption": {
+        "tr": "[[formul-defteri|Formül defteri]], altmışıncı yıl sayfası. [[nisan-03|3 Nisan]].",
+        "en": "[[formul-defteri|The formula book]], the sixtieth-year page. [[nisan-03|3 April]]."
+      },
+      "details": [
+        { "tr": "Liste: bergamot, limon kabuğu, portakal çiçeği, [[lavanta]]. Her satırın yanında miktarı yazıyor.", "en": "The list: bergamot, lemon peel, orange blossom, [[lavanta|lavender]]. Each line has its amount beside it." },
+        { "tr": "Fotoğraf dükkân telefonuyla, [[kasa|kasanın]] üstünde çekilmiş.", "en": "Taken with the shop phone, on top of [[kasa|the safe]]." }
+      ]
+    },
+    {
+      "id": "al-defter-1104", "kind": "illustration", "image": "defter-11-nisan.png",
+      "date": "11.04 · 09:30",
+      "place": { "tr": "İmalathane", "en": "The workshop" },
+      "alt": {
+        "tr": "Aynı defter sayfası. Listedeki bir satırın üstü çizilmiş, yanına başka renk mürekkeple bir kelime eklenmiş.",
+        "en": "The same notebook page. One line of the list is crossed out, with a word added beside it in a different ink."
+      },
+      "caption": {
+        "tr": "Feride: Usta son hâlini yazmış. Babamın huyu bende de var, her değişikliği çekerim.",
+        "en": "Feride: Usta wrote down the final version. I have my father's habit: I photograph every change."
+      },
+      "details": [
+        { "tr": "[[lavanta|Lavantanın]] üstü çizilmiş. Yanına [[mersin-yapragi|mersin yaprağı]] yazılmış.", "en": "[[lavanta|Lavender]] is crossed out. [[mersin-yapragi|Myrtle leaf]] is written beside it." },
+        { "tr": "Sayfanın köşesinde: \"Son. — S.\"", "en": "In the corner of the page: \"Final. — S.\"" }
+      ]
+    },
+    {
+      "id": "al-cakil", "kind": "illustration", "image": "cakiltasi-raf.png",
+      "date": "27.04 · 18:40",
+      "place": { "tr": "Pasaj, Çakıltaşı Kolonya", "en": "The arcade, Çakıltaşı Kolonya" },
+      "alt": {
+        "tr": "Bir dükkân rafında sıra sıra cam kolonya şişeleri. Öndeki şişenin etiketi okunuyor.",
+        "en": "Rows of glass cologne bottles on a shop shelf. The label on the front bottle is legible."
+      },
+      "caption": {
+        "tr": "Feride: [[yeni-dukkan|Pasajdaki yeni dükkânın]] rafı. Kokusu bizim kolonya. Şişesi bile bizimkine benziyor.",
+        "en": "Feride: The shelf at [[yeni-dukkan|the new shop in the arcade]]. The scent is our cologne. Even the bottle looks like ours."
+      },
+      "details": [
+        { "tr": "Etikette: \"No. 1 · Kemeraltı esintisi · [[lavanta]] notalı\"", "en": "On the label: \"No. 1 · A Kemeraltı breeze · with notes of [[lavanta|lavender]]\"" },
+        { "tr": "Etiketin altında küçücük bir baskı işareti var: bir yaprak.", "en": "At the bottom of the label there's a tiny printer's mark: a leaf." }
+      ]
+    },
+    {
+      "id": "al-etiket", "kind": "document",
+      "document": {
+        "template": "poster",
+        "lines": [
+          { "tr": "MERCANKÖŞK · 1964", "en": "MERCANKÖŞK · 1964" },
+          { "tr": "Altmışıncı Yıl Kolonyası · 100 ml", "en": "Sixtieth-Year Cologne · 100 ml" },
+          { "tr": "İçindekiler: bergamot, limon kabuğu, portakal çiçeği, [[lavanta]]", "en": "Ingredients: bergamot, lemon peel, orange blossom, [[lavanta|lavender]]" },
+          { "tr": "PROVA · 8 Nisan", "en": "PROOF · 8 April" },
+          { "tr": "Baskı işareti: bir yaprak", "en": "Printer's mark: a leaf" }
+        ]
+      },
+      "date": "28.04 · 15:12",
+      "place": { "tr": "Dükkân, tezgâh", "en": "The shop, counter" },
+      "alt": {
+        "tr": "Tezgâhta duran, basılmış bir kolonya etiketinin deneme baskısı.",
+        "en": "A trial print of a cologne label lying on the counter."
+      },
+      "caption": {
+        "tr": "Derya: Bizim [[etiket-provasi|etiket provası]]. Levent Bey'in atölyesinden geldi.",
+        "en": "Derya: Our [[etiket-provasi|label proof]]. It came from Levent's print shop."
+      }
+    },
+    {
+      "id": "al-isik", "kind": "illustration", "image": "gece-vitrin.png",
+      "date": "24.04 · 23:10",
+      "place": { "tr": "Kemeraltı, dükkânın önü", "en": "Kemeraltı, outside the shop" },
+      "alt": {
+        "tr": "Gece çekilmiş dar bir çarşı sokağı. Kepenkleri inik dükkânların arasında tek bir vitrin aydınlık.",
+        "en": "A narrow bazaar street at night. Between shuttered shops, a single shop window is lit."
+      },
+      "caption": {
+        "tr": "Yandaki lokantacı attı: \"Sizin ışık açık, haberiniz olsun.\" [[nisan-24-gecesi|24 Nisan gecesi]].",
+        "en": "The restaurant next door sent this: \"Your light's on, just so you know.\" [[nisan-24-gecesi|The night of 24 April]]."
+      },
+      "details": [
+        { "tr": "Işık [[imalathane|imalathanenin]] kapısının altından sızıyor.", "en": "The light is coming from under [[imalathane|the workshop]] door." },
+        { "tr": "Buzlu camın arkasında iki kişinin gölgesi seçiliyor.", "en": "Behind the frosted glass, the shadows of two people can be made out." }
+      ]
+    },
+    {
+      "id": "al-1964", "kind": "document",
+      "document": {
+        "template": "poster",
+        "lines": [
+          { "tr": "KEMERALTI'NIN YENİ KOLONYACISI", "en": "KEMERALTI'S NEW COLOGNE MAKER" },
+          { "tr": "MERCANKÖŞK", "en": "MERCANKÖŞK" },
+          { "tr": "Açılış · 1964", "en": "Grand opening · 1964" },
+          { "tr": "Kokumuzu [[karsi-dukkan|karşı dükkânla]] kıyaslayın!", "en": "Compare our scent with [[karsi-dukkan|the shop across the street]]!" }
+        ]
+      },
+      "date": "20.04 · 12:05",
+      "place": { "tr": "Dükkân, duvar", "en": "The shop, on the wall" },
+      "alt": {
+        "tr": "Duvarda çerçeveli, sararmış eski bir gazete ilanının fotoğrafı.",
+        "en": "A photo of a framed, yellowed old newspaper advert on a wall."
+      },
+      "caption": {
+        "tr": "Feride: Babam altmış yıl önce astırmış. Aysel hâlâ bu ilana kızar.",
+        "en": "Feride: My father put this up sixty years ago. Aysel is still cross about it."
+      }
+    }
+  ],
+  "notes": [
+    {
+      "id": "n-siparis",
+      "title": { "tr": "Sipariş", "en": "Orders" },
+      "date": "01.04",
+      "body": {
+        "tr": "[[levent|Levent Bey]]: 100 ml şişe × 600, altın kapak. Etiket × 600, prova [[derya|Derya]]'da. Kutu: mercan rengi karton. 5 Mayıs raf.",
+        "en": "[[levent|Levent]]: 100 ml bottle × 600, gold caps. Labels × 600, proof with [[derya|Derya]]. Box: coral card. On the shelf 5 May."
+      }
+    },
+    {
+      "id": "n-taslak",
+      "title": { "tr": "Söylenecek", "en": "To say" },
+      "date": "20.04",
+      "body": {
+        "tr": "Feride Hanım'a söylenecek: ay sonu ayrılıyorum, Urla'ya. Otuz yıl oldu. [[emeklilik|Emekliliğim]] çoktan geldi, ben gelmedim. — S.",
+        "en": "To tell Feride Hanım: I'm leaving at the end of the month, for Urla. It's been thirty years. My [[emeklilik|retirement]] came long ago; I just never went. — S."
+      }
+    },
+    {
+      "id": "n-kaan",
+      "title": { "tr": "Kaan", "en": "Kaan" },
+      "date": "21.04",
+      "body": {
+        "tr": "A. Hanım'la Perşembe, 22:30, dükkânda! Kimseye söyleme! Halama sürpriz!",
+        "en": "A. Hanım, Thursday, 22:30, at the shop! Tell no one! A surprise for Auntie!"
+      }
+    },
+    {
+      "id": "n-sifre",
+      "title": { "tr": "Son hâli", "en": "Final version" },
+      "date": "10.04",
+      "lock": {
+        "keyword": "yaz-ikindisi",
+        "hint": { "tr": "İlk kolonyamızın adı", "en": "The name of our first cologne" }
+      },
+      "body": {
+        "tr": "Son hâli, [[nisan-10|10 Nisan]]. [[lavanta|Lavanta]] çıktı, ağır geldi. [[mersin-yapragi|Mersin yaprağı]] girdi. [[formul-defteri|Defteri]] de düzelttim. Etiket için Derya'ya söyleyeceğim. — S.",
+        "en": "Final version, [[nisan-10|10 April]]. [[lavanta|Lavender]] out, too heavy. [[mersin-yapragi|Myrtle leaf]] in. Corrected [[formul-defteri|the book]] too. Must tell Derya about the label. — S."
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "p-tarih", "template": "article", "site": "semtdefteri.test",
+      "title": { "tr": "Kemeraltı'nın altmış yıllık kolonyacısı", "en": "Kemeraltı's sixty-year-old cologne maker" },
+      "date": "02.04",
+      "excerpt": {
+        "tr": "Mercanköşk Kolonya, 1964'te açıldığı dükkânda altmışıncı yılını kutluyor.",
+        "en": "Mercanköşk Kolonya celebrates its sixtieth year in the shop where it opened in 1964."
+      },
+      "body": [
+        {
+          "tr": "Dükkânı 1964'te Feride Hanım'ın babası açmış. İlk kolonyanın adı hâlâ vitrinin üstünde yazıyor: [[yaz-ikindisi|Yaz İkindisi]]. \"Babam İzmir'in yaz ikindisini şişeye koymak istemiş\" diyor Feride Hanım.",
+          "en": "Feride Hanım's father opened the shop in 1964. The name of its first cologne is still written above the window: [[yaz-ikindisi|Yaz İkindisi]], \"Summer Afternoon\". \"My father wanted to bottle an İzmir summer afternoon,\" Feride Hanım says."
+        },
+        {
+          "tr": "Formüller [[kasa|kasadaki]] eski bir [[formul-defteri|formül defterinde]] duruyor. Defteri otuz yıldır [[sinan|Sinan Usta]] tutuyor; [[imalathane|imalathaneye]] ondan başkası pek girmiyor.",
+          "en": "The formulas live in an old [[formul-defteri|formula book]] kept in [[kasa|the safe]]. [[sinan|Sinan Usta]] has kept that book for thirty years; hardly anyone else sets foot in [[imalathane|the workshop]]."
+        },
+        {
+          "tr": "Karşı kaldırımdaki rakiple altmış yıllık bir hikâye var. [[karsi-dukkan|Karşı dükkânın]] sahibi [[aysel|Aysel Hanım]] gülüyor: \"Biz de altmış yaşındayız. Kim önce açtı, orası tartışılır.\"",
+          "en": "There's a sixty-year story with the rival across the pavement. [[aysel|Aysel Hanım]], who owns [[karsi-dukkan|the shop across the street]], laughs: \"We're sixty too. Who opened first is up for debate.\""
+        }
+      ]
+    },
+    {
+      "id": "p-pasaj", "template": "article", "site": "semtdefteri.test",
+      "title": { "tr": "Pasajda yeni kolonyacı", "en": "A new cologne shop in the arcade" },
+      "date": "26.04",
+      "excerpt": {
+        "tr": "Kemeraltı'nda bir pasaja yeni bir kolonya dükkânı açıldı: Çakıltaşı Kolonya.",
+        "en": "A new cologne shop has opened in a Kemeraltı arcade: Çakıltaşı Kolonya."
+      },
+      "body": [
+        {
+          "tr": "[[yeni-dukkan|Pasajdaki yeni dükkân]] Cumartesi kapılarını açtı. Rafta tek bir kolonya var, adı da sade: No. 1. Kurucular \"Kemeraltı'nın kokusu\" diyor.",
+          "en": "[[yeni-dukkan|The new shop in the arcade]] opened its doors on Saturday. There's a single cologne on the shelf, simply named No. 1. The founders call it \"the scent of Kemeraltı\"."
+        },
+        {
+          "tr": "Fotoğraf altı: Açılışta kurdeleyi kesen üç kurucu ortak. Ortadaki, etiket işiyle tanınan [[levent|Levent Bey]].",
+          "en": "Photo caption: The three founding partners cut the ribbon. In the middle, [[levent|Levent]], known for his label printing."
+        },
+        {
+          "tr": "Levent Bey kendi payını şakayla anlatıyor: \"Benim [[ortaklik-payi|ortaklık payım]] küçük ama etiketler benden.\"",
+          "en": "Levent jokes about his share: \"My [[ortaklik-payi|partnership stake]] is small, but the labels are all mine.\""
+        }
+      ]
+    },
+    {
+      "id": "p-cakil", "template": "profile", "site": "taslik.test",
+      "handle": "cakiltasi.kolonya",
+      "title": { "tr": "Çakıltaşı Kolonya · Taşlık", "en": "Çakıltaşı Kolonya · Taşlık" },
+      "date": "27.04",
+      "bio": { "tr": "Kemeraltı, pasaj içi. Yeni ama eski usul.", "en": "Kemeraltı, inside the arcade. New, but the old way." },
+      "excerpt": { "tr": "No. 1 rafta! [[lavanta|Lavanta]] notalı.", "en": "No. 1 is on the shelf! With notes of [[lavanta|lavender]]." },
+      "posts": [
+        {
+          "date": "27.04 · 10:00",
+          "text": {
+            "tr": "No. 1 rafta! Bergamot, limon kabuğu, portakal çiçeği ve [[lavanta]]. Kemeraltı'nın yaz ikindisi bir şişede.",
+            "en": "No. 1 is on the shelf! Bergamot, lemon peel, orange blossom and [[lavanta|lavender]]. A Kemeraltı summer afternoon in a bottle."
+          },
+          "comments": [
+            { "tr": "Bir takipçi: Bu koku bana bir yeri hatırlattı.", "en": "A follower: This scent reminds me of somewhere." },
+            { "tr": "Çakıltaşı: Hatırlatsın diye yaptık.", "en": "Çakıltaşı: That's the idea." }
+          ]
+        },
+        {
+          "date": "24.04 · 20:00",
+          "text": {
+            "tr": "Etiketler geldi! Ortaklarımızdan birinin atölyesinden, mis gibi baskı.",
+            "en": "The labels are here! Printed in one of our partners' own workshop, and beautifully done."
+          },
+          "comments": [
+            { "tr": "Bir takipçi: Çok şık. Hangi matbaa?", "en": "A follower: So elegant. Which printer?" },
+            { "tr": "Çakıltaşı: Ortağımızın işi, adını vermiyoruz.", "en": "Çakıltaşı: Our partner's work. We're not saying who." }
+          ]
+        },
+        {
+          "date": "15.04 · 12:00",
+          "text": { "tr": "Yakında pasajda! Bir kolonya, bir hikâye.", "en": "Coming soon to the arcade! One cologne, one story." }
+        }
+      ]
+    }
+  ],
+  "searches": [
+    { "keyword": "formul-defteri", "results": [ { "page": "p-tarih" } ] },
+    { "keyword": "sinan", "results": [ { "page": "p-tarih" } ] },
+    { "keyword": "aysel", "results": [ { "page": "p-tarih" } ] },
+    { "keyword": "karsi-dukkan", "results": [ { "page": "p-tarih" } ] },
+    { "keyword": "imalathane", "results": [ { "page": "p-tarih" } ] },
+    { "keyword": "yaz-ikindisi", "results": [ { "page": "p-tarih" } ] },
+    { "keyword": "lavanta", "results": [ { "page": "p-cakil" } ] },
+    { "keyword": "yeni-dukkan", "results": [ { "page": "p-cakil" }, { "page": "p-pasaj", "requires": { "topicDone": "t-levent" } } ] },
+    { "keyword": "levent", "results": [ { "page": "p-pasaj", "requires": { "topicDone": "t-levent" } } ] }
+  ],
+  "leads": [
+    {
+      "id": "l-aysel",
+      "text": { "tr": "Aysel Hanım'a cevap yaz", "en": "Reply to Aysel" },
+      "doneWhen": { "topicDone": "t-aysel" }
+    },
+    {
+      "id": "l-sinan",
+      "text": { "tr": "Sinan Usta'yla konuş", "en": "Talk to Sinan Usta" },
+      "doneWhen": { "topicDone": "t-sinan" }
+    },
+    {
+      "id": "l-lavanta",
+      "text": { "tr": "Sinan Usta'ya lavantayı sor", "en": "Ask Sinan Usta about the lavender" },
+      "requires": { "opened": "al-cakil" },
+      "doneWhen": { "asked": ["sinan", "lavanta"] }
+    },
+    {
+      "id": "l-tarih",
+      "text": { "tr": "Arama'da dükkânın hikâyesini bul", "en": "Find the shop's history in Search" },
+      "doneWhen": { "opened": "p-tarih" }
+    },
+    {
+      "id": "l-sifre",
+      "text": { "tr": "Sinan Usta'nın şifreli notunu aç", "en": "Open Sinan Usta's locked note" },
+      "doneWhen": { "hasWord": "nisan-10" }
+    },
+    {
+      "id": "l-kaan-gece",
+      "text": { "tr": "Kaan'a 24 Nisan gecesini sor", "en": "Ask Kaan about the night of 24 April" },
+      "requires": { "all": [ { "opened": "al-isik" }, { "opened": "n-kaan" } ] },
+      "doneWhen": { "topicDone": "t-kaan-gece" }
+    },
+    {
+      "id": "l-aysel-sergi",
+      "text": { "tr": "Aysel Hanım'a ortak sergiyi sor", "en": "Ask Aysel about the joint exhibition" },
+      "doneWhen": { "asked": ["aysel", "ortak-sergi"] }
+    },
+    {
+      "id": "l-derya",
+      "text": { "tr": "Derya'yla konuş", "en": "Talk to Derya" },
+      "doneWhen": { "topicDone": "t-derya" }
+    },
+    {
+      "id": "l-levent",
+      "text": { "tr": "Levent Bey'le konuş", "en": "Talk to Levent" },
+      "doneWhen": { "topicDone": "t-levent" }
+    },
+    {
+      "id": "l-etiket",
+      "text": { "tr": "Derya'ya etiket provasını sor", "en": "Ask Derya about the label proof" },
+      "doneWhen": { "asked": ["derya", "etiket-provasi"] }
+    },
+    {
+      "id": "l-atolye",
+      "text": { "tr": "Atölyeyle eski yazışmayı oku", "en": "Read the old print shop messages" },
+      "doneWhen": { "opened": "th-atolye" }
+    },
+    {
+      "id": "l-levent-ara",
+      "text": { "tr": "Arama'da Levent Bey'i ara", "en": "Search for Levent" },
+      "doneWhen": { "searched": "levent" }
+    },
+    {
+      "id": "l-derya-son",
+      "text": { "tr": "Derya'ya 3 Nisan'ı sor", "en": "Ask Derya about 3 April" },
+      "requires": { "opened": "th-atolye" },
+      "doneWhen": { "topicDone": "t-derya-son" }
+    },
+    {
+      "id": "l-levent-son",
+      "text": { "tr": "Levent Bey'e ortaklık payını sor", "en": "Ask Levent about his partnership stake" },
+      "requires": { "all": [ { "opened": "th-atolye" }, { "opened": "p-pasaj" } ] },
+      "doneWhen": { "topicDone": "t-levent-son" }
+    }
+  ],
+  "report": {
+    "sentences": [
+      {
+        "id": "r1",
+        "template": {
+          "tr": "Kopya kolonyada hâlâ {n1} var; demek formül {z1} yapılan değişiklikten önce dışarı çıktı.",
+          "en": "The copy still has {n1} in it, so the formula got out before the change made on {z1}."
+        },
+        "hint": {
+          "tr": "Pasajdaki şişenin etiketini, defter sayfasının iki fotoğrafıyla karşılaştır. Değişikliğin günü şifreli notta yazıyor.",
+          "en": "Compare the label on the arcade bottle with the two photos of the book page. The day of the change is in the locked note."
+        }
+      },
+      {
+        "id": "r2",
+        "template": {
+          "tr": "Sayfanın fotoğrafını {k1}, {n2} için {k2} göndermişti.",
+          "en": "{k1} had sent the photo of the page to {k2} for {n2}."
+        },
+        "hint": {
+          "tr": "Dükkânın kendi etiketinde de aynı eski liste var. O etiketi kim bastı, metni ona kim yolladı?",
+          "en": "The shop's own label carries the same old list. Who printed that label, and who sent them the text?"
+        }
+      },
+      {
+        "id": "r3",
+        "template": {
+          "tr": "O da listeyi {y1} taşıdı. Sebep: oradaki {s1}.",
+          "en": "He took the list to {y1}; the reason was his {s1} there."
+        },
+        "hint": {
+          "tr": "Semt Defteri'nde pasajdaki dükkânın açılış yazısını oku. Fotoğraf altına bak.",
+          "en": "Read the Semt Defteri piece on the arcade shop's opening. Look at the photo caption."
+        }
+      }
+    ],
+    "slots": [
+      { "id": "n1", "type": "object", "case": "nom", "answer": "lavanta" },
+      { "id": "z1", "type": "time", "case": "loc", "answer": "nisan-10" },
+      { "id": "k1", "type": "person", "case": "nom", "answer": "derya" },
+      { "id": "n2", "type": "object", "case": "nom", "answer": "etiket-provasi" },
+      { "id": "k2", "type": "person", "case": "dat", "answer": "levent" },
+      { "id": "y1", "type": "place", "case": "dat", "answer": "yeni-dukkan" },
+      { "id": "s1", "type": "motive", "case": "nom", "answer": "ortaklik-payi" }
+    ],
+    "distractors": [
+      { "keyword": "sinan", "refutedBy": ["n-sifre", "al-defter-1104"] },
+      { "keyword": "emeklilik", "refutedBy": ["n-taslak", "n-sifre"] },
+      { "keyword": "kaan", "refutedBy": ["al-isik", "al-defter-1104"] },
+      { "keyword": "nisan-24-gecesi", "refutedBy": ["al-isik", "n-sifre"] },
+      { "keyword": "satis-plani", "refutedBy": ["th-grup", "th-kaan"] },
+      { "keyword": "aysel", "refutedBy": ["th-aysel", "p-cakil"] },
+      { "keyword": "karsi-dukkan", "refutedBy": ["al-cakil", "p-tarih"] },
+      { "keyword": "kasa", "refutedBy": ["al-defter-0304", "p-tarih"] },
+      { "keyword": "imalathane", "refutedBy": ["al-isik", "th-grup"] },
+      { "keyword": "mersin-yapragi", "refutedBy": ["al-defter-1104", "al-cakil"] },
+      { "keyword": "nisan-03", "refutedBy": ["n-sifre", "th-atolye"] },
+      { "keyword": "formul-defteri", "refutedBy": ["th-atolye", "al-etiket"] },
+      { "keyword": "ortak-sergi", "refutedBy": ["al-isik", "n-kaan"] }
+    ]
+  },
+  "hints": {
+    "investigation": [
+      {
+        "target": { "topic": "t-aysel" },
+        "direction": { "tr": "Kopyayı ilk fark eden kişi bir mesaj bırakmış.", "en": "The first person to notice the copy left a message." },
+        "concrete": { "tr": "Mesajlar'da Aysel Hanım'a cevap yaz.", "en": "Reply to Aysel in Messages." }
+      },
+      {
+        "target": { "topic": "t-sinan" },
+        "direction": { "tr": "Feride Hanım'ın şüphelendiği kişi cevap vermeye hazır.", "en": "The person Feride suspects is ready to answer." },
+        "concrete": { "tr": "Sinan Usta'yla konuş.", "en": "Talk to Sinan Usta." }
+      },
+      {
+        "target": { "open": "al-cakil" },
+        "direction": { "tr": "Pasajdaki şişenin fotoğrafı Albüm'de.", "en": "The photo of the arcade bottle is in the Album." },
+        "concrete": { "tr": "Albüm'de pasajdaki rafın fotoğrafını aç, Ayrıntılar'a bak.", "en": "Open the arcade shelf photo in the Album and read the Details." }
+      },
+      {
+        "target": { "ask": ["sinan", "lavanta"] },
+        "direction": { "tr": "Kopyanın etiketinde ustanın bilmesi gereken bir şey var.", "en": "The copy's label lists something Usta should know about." },
+        "concrete": { "tr": "Sinan Usta'ya \"lavanta\"yı sor.", "en": "Ask Sinan Usta about \"lavender\"." }
+      },
+      {
+        "target": { "topic": "t-sinan-lavanta" },
+        "direction": { "tr": "Usta anlatmaya başladı.", "en": "Usta has started to explain." },
+        "concrete": { "tr": "Sinan Usta'yla lavanta konuşmasını bitir.", "en": "Finish the lavender conversation with Sinan Usta." }
+      },
+      {
+        "target": { "search": "formul-defteri" },
+        "direction": { "tr": "Dükkânın tarihini yazan bir yazı var.", "en": "Someone has written up the shop's history." },
+        "concrete": { "tr": "Arama'da \"formül defteri\"ni ara.", "en": "Search for \"the formula book\"." }
+      },
+      {
+        "target": { "password": "n-sifre" },
+        "direction": { "tr": "Şifreli notun şifresi dükkânın tarihinde.", "en": "The locked note's password is in the shop's history." },
+        "concrete": { "tr": "Şifreli nota \"Yaz İkindisi\"ni gir.", "en": "Enter \"Yaz İkindisi\" on the locked note." }
+      },
+      {
+        "target": { "topic": "t-derya" },
+        "direction": { "tr": "Tezgâha bakan kişi bir şeyden korkuyor gibi.", "en": "The person at the counter seems frightened of something." },
+        "concrete": { "tr": "Derya'yla konuş.", "en": "Talk to Derya." }
+      },
+      {
+        "target": { "topic": "t-levent" },
+        "direction": { "tr": "Şişeleri ve etiketleri getiren biri var.", "en": "Someone supplies the bottles and labels." },
+        "concrete": { "tr": "Levent Bey'le konuş.", "en": "Talk to Levent." }
+      },
+      {
+        "target": { "ask": ["derya", "etiket-provasi"] },
+        "direction": { "tr": "Etiketin metni dükkândan bir yolla gitmiş olmalı.", "en": "The label text must have left the shop somehow." },
+        "concrete": { "tr": "Derya'ya \"etiket provası\"nı sor.", "en": "Ask Derya about \"the label proof\"." }
+      },
+      {
+        "target": { "open": "th-atolye" },
+        "direction": { "tr": "Mesajlar'da eski bir sohbet açıldı.", "en": "An old chat has appeared in Messages." },
+        "concrete": { "tr": "Levent Bey · Atölye sohbetini oku.", "en": "Read the Levent · Print shop chat." }
+      },
+      {
+        "target": { "search": "levent" },
+        "direction": { "tr": "Levent Bey yeni dükkânı fazla övdü.", "en": "Levent praised the new shop a little too much." },
+        "concrete": { "tr": "Arama'da \"Levent Bey\"i ara.", "en": "Search for \"Levent\"." }
+      },
+      {
+        "target": { "open": "al-isik" },
+        "direction": { "tr": "Birisi bir gece dükkânın ışığını görmüş.", "en": "Someone saw the shop light on one night." },
+        "concrete": { "tr": "Albüm'de gece çekilen fotoğrafa bak.", "en": "Look at the night-time photo in the Album." }
+      },
+      {
+        "target": { "ask": ["kaan", "nisan-24-gecesi"] },
+        "direction": { "tr": "Kaan'ın Notlar'daki planı o geceye denk geliyor.", "en": "Kaan's plan in Notes falls on that night." },
+        "concrete": { "tr": "Kaan'a \"24 Nisan gecesi\"ni sor.", "en": "Ask Kaan about \"the night of 24 April\"." }
+      },
+      {
+        "target": { "ask": ["aysel", "ortak-sergi"] },
+        "direction": { "tr": "Kaan o gece yalnız değildi.", "en": "Kaan wasn't alone that night." },
+        "concrete": { "tr": "Aysel Hanım'a \"ortak sergi\"yi sor.", "en": "Ask Aysel about \"the joint exhibition\"." }
+      },
+      {
+        "target": { "ask": ["derya", "nisan-03"] },
+        "direction": { "tr": "Atölyedeki ilk mesajın tarihine bak.", "en": "Check the date of the first print shop message." },
+        "concrete": { "tr": "Derya'ya \"3 Nisan\"ı sor.", "en": "Ask Derya about \"3 April\"." }
+      },
+      {
+        "target": { "ask": ["levent", "ortaklik-payi"] },
+        "direction": { "tr": "Levent Bey'in iki sözü birbirini tutmuyor.", "en": "Two things Levent said don't fit together." },
+        "concrete": { "tr": "Levent Bey'e \"ortaklık payı\"nı sor.", "en": "Ask Levent about his \"partnership stake\"." }
+      }
+    ]
+  },
+  "epilogue": {
+    "tr": "Sinan Usta Urla'ya gitmeden önce formül defterini Derya'ya teslim etti: \"Bundan sonra fotoğraf çekme, yaz.\" Altmışıncı yıl kolonyası 5 Mayıs'ta rafa çıktı; ilk şişeyi Aysel Hanım \"kokusuna bakmak için\" aldı. Müjgan Hanım: \"Feride Hanım büroya bir şişe bırakmış şefim. Lavantasız.\" Vedat: \"Kolonyayı da çözdük ha. Çayı demle ortak, kapıda yine biri var.\"",
+    "en": "Before leaving for Urla, Sinan Usta handed the formula book to Derya: \"From now on, don't photograph it. Write it out.\" The sixtieth-year cologne went on the shelf on 5 May; Aysel bought the first bottle \"just to check the scent\". Müjgan: \"Feride Hanım left a bottle for the office, chief. No lavender.\" Vedat: \"So we cracked the cologne too. Put the kettle on, partner. There's someone at the door again.\""
+  },
+  "teaser": {
+    "from": { "tr": "Nil", "en": "Nil" },
+    "text": {
+      "tr": "Dedemin telefonu açıldı. Albümde bir kâğıdın fotoğrafı var, amcamlar sahte diyor.",
+      "en": "Grandad's phone is unlocked. There's a photo of a handwritten note in the album. My uncles say it's fake."
+    }
+  }
+}
