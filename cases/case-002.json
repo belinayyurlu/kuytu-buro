@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": 2,
+  "id": "case-002",
+  "caseVersion": 1,
+  "order": 2,
+  "access": "free",
+  "meta": {
+    "title": { "tr": "Perde Açılmadan", "en": "Before the Curtain Rises" },
+    "shareTitle": { "tr": "Perde Açılmadan", "en": "Before the Curtain Rises" },
+    "owner": "Nilgün",
+    "location": { "tr": "Moda", "en": "Moda" },
+    "dateLabel": { "tr": "20 Kasım, Cuma", "en": "Friday, 20 November" },
+    "intro": {
+      "tr": "Naftalin Kumpanyası'nın başrolü Nilgün'e üç gündür gizli numaradan mesaj geliyor. Prömiyer Cumartesi. Telefonu sahibi bıraktı. Kilit açık, tutanak imzalı.\n\nYönetmenleri Haldun Hoca, Nilgün Hanım'ı kolundan tutup getirdi şefim. Nilgün Hanım telefonu masaya koydu, \"Cumartesi'ye kadar sizde kalsın, ben zaten bakmaya korkuyorum\" dedi. Hoca da çay istedi. İki şekerli. — M.",
+      "en": "For three days Nilgün, the lead of the Naftalin Kumpanyası theatre group, has been getting messages from a hidden number. The premiere is on Saturday. She left the phone herself. Unlocked, handover form signed.\n\nTheir director, Haldun Hoca, marched Nilgün Hanım in by the arm, chief. She put the phone on the desk and said, \"Keep it until Saturday. I'm too scared to look at it anyway.\" Hoca asked for tea. Two sugars. — M."
+    },
+    "phoneClock": "16:20",
+    "carrier": "Tünel",
+    "battery": 3
+  },
+  "keywords": [
+    {
+      "id": "haldun", "type": "person",
+      "tr": { "nom": "Haldun Hoca", "acc": "Haldun Hoca'yı", "dat": "Haldun Hoca'ya" },
+      "en": "Haldun Hoca",
+      "profile": {
+        "role": { "tr": "Yönetmen, emekli edebiyat öğretmeni", "en": "Director, retired literature teacher" },
+        "facts": [
+          {
+            "id": "f-haldun-imla",
+            "text": { "tr": "Gruptaki herkesin yazımını düzeltir", "en": "Corrects everyone's spelling in the group" },
+            "source": { "tr": "Mesajlar · Naftalin Kumpanyası", "en": "Messages · Naftalin Kumpanyası" },
+            "requires": { "opened": "th-grup" }
+          },
+          {
+            "id": "f-haldun-bilet",
+            "text": { "tr": "Bilet satışı kötü gidince salonu küçülttü", "en": "Moved to a smaller hall when ticket sales went badly" },
+            "source": { "tr": "Albüm · Bilet çizelgesi", "en": "Album · Ticket sheet" },
+            "requires": { "opened": "al-bilet" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ece", "type": "person",
+      "tr": { "nom": "Ece", "acc": "Ece'yi", "dat": "Ece'ye" },
+      "en": "Ece",
+      "profile": {
+        "role": { "tr": "Yedek oyuncu; Nilgün çıkmazsa rol onun", "en": "Understudy; the part is hers if Nilgün drops out" },
+        "facts": [
+          {
+            "id": "f-ece-video",
+            "text": { "tr": "Perşembe 21:00'de sahnedeydi, video var", "en": "Was on stage at 21:00 on Thursday; there's a video" },
+            "source": { "tr": "Arama · Ece'nin Taşlık sayfası", "en": "Search · Ece's Taşlık page" },
+            "requires": { "opened": "p-ece" }
+          },
+          {
+            "id": "f-ece-cuma",
+            "text": { "tr": "Salon değişikliğini Cuma sabahı gruptan öğrendi", "en": "Learned about the hall change from the group on Friday morning" },
+            "source": { "tr": "Mesajlar · Naftalin Kumpanyası", "en": "Messages · Naftalin Kumpanyası" },
+            "requires": { "opened": "th-grup" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "mert", "type": "person",
+      "tr": { "nom": "Mert", "acc": "Mert'i", "dat": "Mert'e" },
+      "en": "Mert",
+      "profile": {
+        "role": { "tr": "Işık ve ses", "en": "Lights and sound" },
+        "facts": [
+          {
+            "id": "f-mert-isik",
+            "text": { "tr": "Perşembe 21:00'de ışık masasındaydı", "en": "Was at the lighting desk at 21:00 on Thursday" },
+            "source": { "tr": "Arama · Ece'nin Taşlık sayfası", "en": "Search · Ece's Taşlık page" },
+            "requires": { "opened": "p-ece" }
+          },
+          {
+            "id": "f-mert-cuma",
+            "text": { "tr": "Salon değişikliğini Cuma sabahı gruptan öğrendi", "en": "Learned about the hall change from the group on Friday morning" },
+            "source": { "tr": "Mesajlar · Naftalin Kumpanyası", "en": "Messages · Naftalin Kumpanyası" },
+            "requires": { "opened": "th-grup" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "suna", "type": "person",
+      "tr": { "nom": "Suna", "acc": "Suna'yı", "dat": "Suna'ya" },
+      "en": "Suna",
+      "profile": {
+        "role": { "tr": "Kostümcü, Nilgün'ün otuz yıllık arkadaşı", "en": "Costume maker, Nilgün's friend of thirty years" },
+        "facts": [
+          {
+            "id": "f-suna-video",
+            "text": { "tr": "Perşembe 21:00'de videoda etek iğneliyor", "en": "In the video at 21:00 on Thursday, pinning a hem" },
+            "source": { "tr": "Arama · Ece'nin Taşlık sayfası", "en": "Search · Ece's Taşlık page" },
+            "requires": { "opened": "p-ece" }
+          },
+          {
+            "id": "f-suna-salon",
+            "text": { "tr": "Salon değişikliğini Perşembe akşamı biliyordu", "en": "Knew about the hall change on Thursday evening" },
+            "source": { "tr": "Mesajlar · Haldun Hoca", "en": "Messages · Haldun Hoca" },
+            "requires": { "topicDone": "t-haldun-salon" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ipek", "type": "person",
+      "tr": { "nom": "İpek", "acc": "İpek'i", "dat": "İpek'e" },
+      "en": "İpek",
+      "profile": {
+        "role": { "tr": "Suna'nın yeğeni", "en": "Suna's niece" },
+        "facts": [
+          {
+            "id": "f-ipek-nisan",
+            "text": { "tr": "Geçen Pazar nişanlandı", "en": "Got engaged last Sunday" },
+            "source": { "tr": "Arama · İpek'in Taşlık sayfası", "en": "Search · İpek's Taşlık page" },
+            "requires": { "opened": "p-ipek" }
+          }
+        ]
+      }
+    },
+    {
+      "id": "kucuk-salon", "type": "place",
+      "tr": { "nom": "küçük salon", "acc": "küçük salonu", "dat": "küçük salona", "loc": "küçük salonda" },
+      "en": "the small hall"
+    },
+    {
+      "id": "kulis", "type": "place",
+      "tr": { "nom": "kulis", "acc": "kulisi", "dat": "kulise", "loc": "kuliste" },
+      "en": "the dressing room"
+    },
+    {
+      "id": "nisan-salonu", "type": "place",
+      "tr": { "nom": "nişan salonu", "acc": "nişan salonunu", "dat": "nişan salonuna", "loc": "nişan salonunda" },
+      "en": "the engagement hall"
+    },
+    {
+      "id": "yesil-elbise", "type": "object",
+      "tr": { "nom": "yeşil elbise", "acc": "yeşil elbiseyi" },
+      "en": "the green dress"
+    },
+    {
+      "id": "sonra-gonder", "type": "object",
+      "tr": { "nom": "sonra gönder", "acc": "sonra gönder'i" },
+      "en": "Send Later"
+    },
+    {
+      "id": "gizli-numara", "type": "object",
+      "tr": { "nom": "gizli numara", "acc": "gizli numarayı" },
+      "en": "the hidden number"
+    },
+    {
+      "id": "kus-bros", "type": "object",
+      "tr": { "nom": "kuş broş", "acc": "kuş broşu" },
+      "en": "the bird brooch"
+    },
+    {
+      "id": "prom-2009", "type": "object",
+      "tr": { "nom": "2009 prömiyeri", "acc": "2009 prömiyerini" },
+      "en": "the 2009 premiere"
+    },
+    { "id": "persembe-aksami", "type": "time", "tr": { "nom": "Perşembe akşamı", "dat": "Perşembe akşamına" }, "en": "Thursday evening" },
+    { "id": "cuma-sabahi", "type": "time", "tr": { "nom": "Cuma sabahı", "dat": "Cuma sabahına" }, "en": "Friday morning" },
+    { "id": "sali", "type": "time", "tr": { "nom": "Salı", "dat": "Salı'ya" }, "en": "Tuesday" },
+    { "id": "cumartesi", "type": "time", "tr": { "nom": "Cumartesi", "dat": "Cumartesi'ye" }, "en": "Saturday" },
+    { "id": "basrol", "type": "motive", "tr": { "nom": "başrol" }, "en": "the lead role" },
+    { "id": "bilet-satisi", "type": "motive", "tr": { "nom": "bilet satışı" }, "en": "ticket sales" }
+  ],
+  "contacts": [
+    {
+      "id": "haldun", "name": "Haldun Hoca", "keyword": "haldun", "number": "0 5•• ••• •• 38",
+      "genericReplies": [
+        { "tr": "Bu hususta bir bilgim yok.", "en": "I have no knowledge on that matter." },
+        { "tr": "Bunu bilmiyorum. Bildiğim metinlerde de böyle bir şey geçmiyor.", "en": "I don't know. Nor does it appear in any text I know." }
+      ]
+    },
+    {
+      "id": "suna", "name": "Suna", "keyword": "suna", "number": "0 5•• ••• •• 54",
+      "genericReplies": [
+        { "tr": "Ay bilmiyorumki canım.", "en": "Oh, I've no idea infact, love." },
+        { "tr": "Bunun hakkında hiçbir fikrim yok, inanki.", "en": "I've no idea about that, honestly. Not alot I can tell you." }
+      ]
+    },
+    {
+      "id": "ece", "name": "Ece", "keyword": "ece", "number": "0 5•• ••• •• 24",
+      "genericReplies": [
+        { "tr": "Bilmiyorum, bir fikrim yok.", "en": "I don't know. No idea." },
+        { "tr": "Onu hiç duymadım.", "en": "Never heard of it." }
+      ]
+    },
+    {
+      "id": "mert", "name": "Mert", "keyword": "mert", "number": "0 5•• ••• •• 90",
+      "genericReplies": [
+        { "tr": "Bilgim yok.", "en": "No idea." },
+        { "tr": "Onu bilmem. Ben ışığa bakarım.", "en": "Don't know that one. I do the lights." }
+      ]
+    },
+    { "id": "gizli", "name": "Gizli Numara", "number": "•••" }
+  ],
+  "threads": [
+    {
+      "id": "th-haldun", "kind": "chat", "contact": "haldun",
+      "history": [
+        {
+          "from": "owner", "day": { "tr": "Salı", "en": "Tuesday" }, "time": "09:30",
+          "text": {
+            "tr": "Hocam, [[gizli-numara|gizli numaradan]] bir mesaj geldi. Cumartesi çıkma diyor.",
+            "en": "Hocam, I got a message from a [[gizli-numara|hidden number]]. It says don't go on on Saturday."
+          }
+        },
+        {
+          "from": "contact", "time": "09:41",
+          "text": {
+            "tr": "Nilgün, ciddiye alma. Prömiyerden önce böyle şeyler olur; kıskançlık, sinir, bilmem ne. Akşam provada konuşuruz.",
+            "en": "Nilgün, don't take it seriously. These things happen before a premiere: jealousy, nerves, what have you. We'll talk at rehearsal tonight."
+          }
+        },
+        {
+          "from": "owner", "day": { "tr": "Çarşamba", "en": "Wednesday" }, "time": "13:05",
+          "text": { "tr": "Bir tane daha geldi.", "en": "Another one came." }
+        },
+        {
+          "from": "contact", "time": "13:20",
+          "text": {
+            "tr": "Ekran görüntüsünü al, sakın silme. Akşam birlikte bakarız.",
+            "en": "Take a screenshot and do not delete it. We'll look at it together this evening."
+          }
+        },
+        {
+          "from": "contact", "day": { "tr": "Perşembe", "en": "Thursday" }, "time": "18:40",
+          "text": {
+            "tr": "Nilgün, bilet durumu malum. Cumartesi'yi [[kucuk-salon|küçük salona]] alıyorum. Bir sen biliyorsun, bir de Suna; askıları o taşıyacak. Gruba sabah yazarım.",
+            "en": "Nilgün, you know how ticket sales stand. I'm moving Saturday to [[kucuk-salon|the small hall]]. Only you know, and Suna; she'll carry the costume rails. I'll tell the group in the morning."
+          }
+        },
+        {
+          "from": "owner", "time": "18:44",
+          "text": { "tr": "Peki hocam.", "en": "All right, Hocam." }
+        },
+        {
+          "from": "contact", "time": "21:04",
+          "text": {
+            "tr": "Nilgün, yine mi mesaj geldi? Yüzün bembeyaz oldu. Bekle, yanına geliyorum.",
+            "en": "Nilgün, another message? You've gone white as a sheet. Wait, I'm coming over."
+          }
+        },
+        {
+          "from": "contact", "day": { "tr": "Bugün", "en": "Today" }, "time": "10:15",
+          "text": {
+            "tr": "Öğleden sonra seni bir yere götürüyorum. Yeldeğirmeni, Mürdüm Han, üçüncü kat. İtiraz kabul etmiyorum.",
+            "en": "This afternoon I'm taking you somewhere. Yeldeğirmeni, Mürdüm Han, third floor. No objections accepted."
+          }
+        },
+        {
+          "from": "contact", "time": "16:02",
+          "text": {
+            "tr": "Dedektif bu mesajı okuyorsa: buyurun, sorularınızı bekliyorum. Yalnız noktasına virgülüne dikkat ederek.",
+            "en": "If the detective is reading this: go ahead, I await your questions. Kindly mind your punctuation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "th-suna", "kind": "chat", "contact": "suna",
+      "history": [
+        {
+          "from": "contact", "day": { "tr": "Geçen Cumartesi", "en": "Last Saturday" }, "time": "20:10",
+          "text": {
+            "tr": "Yarın [[ipek|İpek]]'in nişanı canım, bütün gün oradayım öyleki telefona bakamam. Hoca'ya sen söyle.",
+            "en": "Tomorrow's [[ipek|İpek]]'s engagement, love. I'll be there all day so atleast tell Hoca for me, I won't be looking at my phone."
+          }
+        },
+        {
+          "from": "owner", "time": "20:14",
+          "text": { "tr": "Tebrikler. Söylerim.", "en": "Congratulations. I'll tell him." }
+        },
+        {
+          "from": "owner", "day": { "tr": "Pazartesi", "en": "Monday" }, "time": "12:30",
+          "text": {
+            "tr": "Suna, Perşembe provada yeşil elbiseyi giyeyim mi?",
+            "en": "Suna, shall I wear the green dress at Thursday's rehearsal?"
+          }
+        },
+        {
+          "from": "contact", "time": "12:52",
+          "text": {
+            "tr": "Ütüye verdim canım, Cumartesi'ye yetişirki. Provada kendi kıyafetini giy, bir şey olmaz.",
+            "en": "I've sent it to be pressed, love. It'll be back for Saturday ofcourse. Wear your own clothes for rehearsal, it's fine."
+          }
+        },
+        {
+          "from": "owner", "day": { "tr": "Salı", "en": "Tuesday" }, "time": "09:12",
+          "text": {
+            "tr": "Suna, gizli numaradan bir mesaj geldi. 2009'u yazmış.",
+            "en": "Suna, I got a message from a hidden number. It mentions 2009."
+          }
+        },
+        {
+          "from": "contact", "time": "09:20",
+          "text": {
+            "tr": "Ay kim yazar öyle bir şeyi! Kimse bilmiyorki.",
+            "en": "Oh, who'd write a thing like that! Nobody knows, ofcourse."
+          }
+        },
+        {
+          "from": "owner", "day": { "tr": "Çarşamba", "en": "Wednesday" }, "time": "13:08",
+          "text": { "tr": "Bir tane daha.", "en": "Another one." }
+        },
+        {
+          "from": "contact", "time": "13:15",
+          "text": {
+            "tr": "Haldun'a göster. Ben yanındayımki, korkma.",
+            "en": "Show Haldun. I'm right beside you infact, don't be scared."
+          }
+        },
+        {
+          "from": "contact", "day": { "tr": "Perşembe", "en": "Thursday" }, "time": "22:15",
+          "text": {
+            "tr": "Eve vardın mı canım? Yarın sabah erkenden geliyorumki yalnız kalma.",
+            "en": "Home yet, love? I'm coming over first thing tomorrow so atleast you won't be alone."
+          }
+        },
+        {
+          "from": "owner", "time": "22:20",
+          "text": { "tr": "Vardım. Sabah eczanedeyim, gelme.", "en": "I'm home. I'm at the pharmacy in the morning, don't come." }
+        },
+        {
+          "from": "contact", "day": { "tr": "Bugün", "en": "Today" }, "time": "15:30",
+          "text": {
+            "tr": "Haldun seni dedektife mi götürmüş? Ay ne gerek vardı, ben buradayımki.",
+            "en": "Haldun took you to a detective? Oh, what for, I'm right here ofcourse."
+          }
+        }
+      ]
+    },
+    {
+      "id": "th-ece", "kind": "chat", "contact": "ece",
+      "history": [
+        {
+          "from": "contact", "day": { "tr": "Salı", "en": "Tuesday" }, "time": "20:15",
+          "text": {
+            "tr": "Nilgün abla, bir mesaj gelmiş diye duydum. İyi misin?",
+            "en": "Nilgün, I heard you got some message. Are you ok?"
+          }
+        },
+        {
+          "from": "owner", "time": "20:30",
+          "text": { "tr": "İyiyim Ece. Sağ ol.", "en": "I'm fine, Ece. Thanks." }
+        },
+        {
+          "from": "contact", "day": { "tr": "Perşembe", "en": "Thursday" }, "time": "21:20",
+          "text": {
+            "tr": "Provayı Taşlık'a koydum, arkada sen de varsın. Kızma lütfen.",
+            "en": "I put the rehearsal up on Taşlık, you're in the back of it. Please don't be mad."
+          }
+        },
+        {
+          "from": "contact", "day": { "tr": "Bugün", "en": "Today" }, "time": "14:05",
+          "text": {
+            "tr": "Hoca seni dedektife götürüyormuş. Herkes bana bakıyor zaten.",
+            "en": "Hoca's taking you to a detective, apparently. Everyone's looking at me anyway."
+          }
+        }
+      ]
+    },
+    {
+      "id": "th-mert", "kind": "chat", "contact": "mert",
+      "history": [
+        {
+          "from": "owner", "day": { "tr": "Çarşamba", "en": "Wednesday" }, "time": "18:05",
+          "text": { "tr": "Mert, Cumartesi ışık provası kaçta?", "en": "Mert, what time's the lighting run on Saturday?" }
+        },
+        {
+          "from": "contact", "time": "18:09",
+          "text": { "tr": "17:00. Hatırlatma gelir.", "en": "17:00. You'll get a reminder." }
+        },
+        {
+          "from": "contact", "day": { "tr": "Bugün", "en": "Today" }, "time": "15:40",
+          "text": { "tr": "Hoca söyledi. Dedektif yazarsa cevap veririm.", "en": "Hoca told me. If the detective writes, I'll answer." }
+        }
+      ]
+    },
+    {
+      "id": "th-grup", "kind": "group", "members": ["haldun", "suna", "ece", "mert"],
+      "title": { "tr": "Naftalin Kumpanyası", "en": "Naftalin Kumpanyası" },
+      "history": [
+        {
+          "from": "mert", "day": { "tr": "Pazartesi", "en": "Monday" }, "time": "18:00",
+          "text": {
+            "tr": "Hatırlatma: Salı 19:30 prova. Geç kalan çay ısmarlar.",
+            "en": "Reminder: rehearsal Tuesday 19:30. Late arrivals buy the tea."
+          }
+        },
+        {
+          "from": "ece", "time": "18:07",
+          "text": { "tr": "geliyorum, bende simit getiririm", "en": "im coming, ill bring simit to" }
+        },
+        {
+          "from": "haldun", "time": "18:15",
+          "text": {
+            "tr": "\"Ben de\" ayrı yazılır, Ece. Simide itirazım yok.",
+            "en": "\"Too\", Ece, with two o's. I have no objection to the simit."
+          }
+        },
+        {
+          "from": "mert", "day": { "tr": "Çarşamba", "en": "Wednesday" }, "time": "18:00",
+          "text": {
+            "tr": "Hatırlatma: Perşembe 19:30 kostümlü prova. Herkes kostümüyle.",
+            "en": "Reminder: dress rehearsal Thursday 19:30. Everyone in costume."
+          }
+        },
+        {
+          "from": "suna", "time": "18:12",
+          "text": {
+            "tr": "Kostümler hazır. İğneleri de getiriyorumki kimse eteğine basmasın.",
+            "en": "Costumes are ready. I'm bringing pins ofcourse, so nobody treads on a hem."
+          }
+        },
+        {
+          "from": "haldun", "time": "18:20",
+          "text": {
+            "tr": "Suna'cığım, \"getiriyorum ki\" ayrı yazılır. Kırk yıldır söylüyorum, kırk birinci kez söyleyeyim.",
+            "en": "Suna dear, \"of course\" is two words. I have said so for forty years; allow me to say it a forty-first time."
+          }
+        },
+        {
+          "from": "suna", "time": "18:22",
+          "text": {
+            "tr": "Hocam bu yaştan sonra mı öğreneceğimki.",
+            "en": "Hocam, am I really going to learn that at my age, ofcourse not."
+          }
+        },
+        {
+          "from": "mert", "day": { "tr": "Perşembe", "en": "Thursday" }, "time": "22:30",
+          "text": {
+            "tr": "Bilet çizelgesini attım. 220 koltukta 96 satış.",
+            "en": "Sent the ticket sheet. 96 sold out of 220 seats."
+          }
+        },
+        {
+          "from": "haldun", "day": { "tr": "Cuma", "en": "Friday" }, "time": "08:30",
+          "text": {
+            "tr": "Arkadaşlar, Cumartesi [[kucuk-salon|küçük salondayız]]. Bilet durumu ortada. Kimse üzülmesin; küçük salon bu oyuna yakışır.",
+            "en": "Friends, on Saturday we are in [[kucuk-salon|the small hall]]. You all know how tickets stand. Let no one be downcast; the small hall suits this play."
+          }
+        },
+        {
+          "from": "mert", "time": "08:41",
+          "text": {
+            "tr": "Küçük salonda ışık masası yok. Öğlene kadar kurarım.",
+            "en": "There's no lighting desk in the small hall. I'll set one up by noon."
+          }
+        },
+        {
+          "from": "ece", "time": "08:52",
+          "text": {
+            "tr": "küçük salon mu?? bende şimdi gördüm. ne zaman karar verildi bu",
+            "en": "small hall?? i only just saw it to. when was this decided"
+          }
+        },
+        {
+          "from": "haldun", "time": "09:01",
+          "text": {
+            "tr": "Dün akşam, Ece. \"Ben de\" yine ayrı yazılır.",
+            "en": "Last night, Ece. And it is still \"too\"."
+          }
+        },
+        {
+          "from": "suna", "time": "09:10",
+          "text": {
+            "tr": "Askıları ben taşırım hocam, merak etmeyinki.",
+            "en": "I'll carry the rails, Hocam. Don't worry about it, ofcourse."
+          }
+        }
+      ]
+    },
+    {
+      "id": "th-gizli", "kind": "archive", "contact": "gizli",
+      "history": [
+        {
+          "from": "contact", "day": { "tr": "Salı", "en": "Tuesday" }, "time": "09:00",
+          "text": {
+            "tr": "[[cumartesi|Cumartesi]] sahneye çıkma. Çıkarsan [[prom-2009|2009'u]] herkes öğrenir.",
+            "en": "Don't go on stage [[cumartesi|on Saturday]]. If you do, everyone finds out about [[prom-2009|2009]]."
+          }
+        },
+        {
+          "from": "contact", "day": { "tr": "Çarşamba", "en": "Wednesday" }, "time": "13:00",
+          "text": {
+            "tr": "Şaka sanma. Perde açılmadan çekil, kimse bir şey öğrenmesin.",
+            "en": "Don't think this is a joke. Step down before the curtain rises and nobody needs to find out."
+          }
+        },
+        {
+          "from": "contact", "day": { "tr": "Perşembe", "en": "Thursday" }, "time": "21:00",
+          "text": {
+            "tr": "Cumartesi [[kucuk-salon|küçük salonda]] da olsa çıkma. 2009'da ne olduğunu biliyorsunki.",
+            "en": "Even if it's [[kucuk-salon|the small hall]] on Saturday, don't go on. Ofcourse you know what happened in 2009."
+          }
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "t-haldun", "contact": "haldun",
+      "title": { "tr": "Mesajlar", "en": "The messages" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba, Kuytu Büro'dan yazıyorum. Mesajınızı okudum.", "en": "Hello, Kuytu Büro here. I read your message." },
+              "reply": [ { "tr": "Merhaba. Nilgün'ü size ben getirdim. Kendisi korkuyor; ben korkmuyorum, kızıyorum.", "en": "Good afternoon. I am the one who brought Nilgün to you. She is frightened. I am not frightened; I am angry." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Haldun Hoca, Nilgün'ü buraya siz getirdiniz.", "en": "Haldun Hoca, you're the one who brought Nilgün in." },
+              "reply": [ { "tr": "Getirdim. Kolundan tutup getirdim; kendi hâline bıraksam telefonu kapatıp eve kapanacaktı.", "en": "I did. By the arm. Left to herself, she would have switched off her phone and locked herself in at home." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Üç gündür [[gizli-numara|gizli numaradan]] mesaj geliyor. Üçünde de aynı şey yazıyor: [[cumartesi|Cumartesi]] sahneye çıkma.",
+              "en": "For three days the messages have come from a [[gizli-numara|hidden number]]. All three say the same thing: don't go on stage [[cumartesi|on Saturday]]."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Mesajları ciddiye alıyor musunuz?", "en": "Do you take the messages seriously?" },
+              "reply": [ { "tr": "İlkini almadım. Prömiyerden önce herkesin sinirleri bozuktur. Üçüncüsünü aldım.", "en": "Not the first. Everyone's nerves are frayed before a premiere. The third, yes." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Sizce kim yazıyor?", "en": "Who do you think is writing them?" },
+              "reply": [ { "tr": "Tahmin yürütmem. Ben edebiyat öğretmeniyim; metne bakarım.", "en": "I do not speculate. I am a literature teacher; I look at the text." } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Şimdilik bu kadar, sonra yazarım.", "en": "That's all for now, I'll write later." },
+              "reply": [ { "tr": "Peki. Akşama kadar salondayım.", "en": "Very well. I shall be at the hall until evening." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Üçüncüsü [[persembe-aksami|Perşembe akşamı]] tam dokuzda geldi. Kostümlü provadaydık, hepimiz salondaydık. [[ece|Ece]] provayı telefonuyla çekiyordu; görmek isterseniz ona yazın.",
+              "en": "The third arrived at nine sharp on [[persembe-aksami|Thursday evening]]. We were at the dress rehearsal, all of us in the hall. [[ece|Ece]] was filming it on her phone. If you'd like to see it, write to her."
+            }
+          ],
+          "unlocks": [ { "contact": "ece" }, { "lead": "l-ece" } ]
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Provada kimler vardı?", "en": "Who was at the rehearsal?" },
+              "reply": [ { "tr": "Altı kişiyiz, biri gripti. Perşembe ben, Nilgün, Ece, Suna, bir de ışıkta Mert vardı.", "en": "There are six of us; one had the flu. On Thursday it was me, Nilgün, Ece, Suna, and Mert on the lights." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Nilgün çıkmazsa ne olur?", "en": "What happens if Nilgün doesn't go on?" },
+              "reply": [ { "tr": "Rol Ece'ye geçer, yedek odur. Bunu herkes biliyor, Ece de biliyor.", "en": "The part goes to Ece; she is the understudy. Everyone knows that, Ece included." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Bir şey daha söyleyeyim, başkasından duymayın: [[bilet-satisi|bilet satışı]] kötü. Oyunu iptal etsem kimse yüzüme vurmaz. Ama ben bu oyunu [[prom-2009|2009'dan]] beri bekliyorum.",
+              "en": "One more thing, so you don't hear it elsewhere: [[bilet-satisi|ticket sales]] are poor. If I cancelled, no one would hold it against me. But I have been waiting for this play since [[prom-2009|2009]]."
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    },
+    {
+      "id": "t-suna", "contact": "suna",
+      "title": { "tr": "Nilgün", "en": "Nilgün" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba Suna, Kuytu Büro'dan yazıyorum.", "en": "Hello Suna, I'm writing from Kuytu Büro." },
+              "reply": [ { "tr": "Ay! Dedektif siz misiniz? Nilgün telefonunu size bırakmış, öyleki elinden hiç düşürmez.", "en": "Oh! You're the detective? Nilgün left you her phone, and she never lets go of it infact." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Suna, Nilgün'ün telefonu bende. Dedektifim.", "en": "Suna, I have Nilgün's phone. I'm the detective." },
+              "reply": [ { "tr": "Ay bir an Nilgün yazıyor sandım, yüreğim ağzıma geldi. Hoş geldiniz mi demeliyim, bilemedimki.", "en": "Oh, for a second I thought it was Nilgün, my heart jumped. Should I say welcome? I don't know ofcourse." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Nilgün otuz yıllık arkadaşım. Bu mesajlar onu mahvetti, ben de uyuyamıyorum. Kim yapar böyle bir şeyi, aklım almıyorki.",
+              "en": "Nilgün's been my friend for thirty years. These messages have wrecked her, and I can't sleep either. Who'd do such a thing? I can't get my head round it infact."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Perşembe akşamı neredeydiniz?", "en": "Where were you on Thursday evening?" },
+              "reply": [ { "tr": "Provadaydım canım, nerede olacağım. Dokuzda Ece'nin eteğini iğneliyordum, videoda bile varımki.", "en": "At rehearsal, love, where else. At nine I was pinning Ece's hem. I'm in the video aswell." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Nilgün provaya neden kostümsüz geldi?", "en": "Why was Nilgün at rehearsal without a costume?" },
+              "reply": [ { "tr": "Elbisesi ütüdeydi. Ben verdim ütüye, öyleki prömiyere pırıl pırıl olsun.", "en": "Her dress was at the pressers. I sent it myself, so atleast it's spotless for the premiere." } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Sizi meşgul etmeyeyim, sonra yazarım.", "en": "I won't keep you. I'll write later." },
+              "reply": [ { "tr": "Yazın canım. İğne elimde ama telefona bakarımki.", "en": "Do write, love. I've a needle in my hand but I'll check my phone ofcourse." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Kumpanyanın kostümcüsü benim, her elbise benden sorulur. [[yesil-elbise|Yeşil elbise]] de Cumartesi askısında olur, merak etmeyinki.",
+              "en": "I'm the group's costume maker; every dress is my responsibility. [[yesil-elbise|The green dress]] will be on its hanger on Saturday ofcourse, don't you worry."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Nilgün'e kim kötülük ister sizce?", "en": "Who'd want to hurt Nilgün, do you think?" },
+              "reply": [ { "tr": "Kimse! Herkes onu sever. Ece biraz kıskanır belki, gençtirki.", "en": "Nobody! Everyone loves her. Ece's a bit jealous maybe, she's young ofcourse." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "2009'da ne olduğunu biliyor musunuz?", "en": "Do you know what happened in 2009?" },
+              "reply": [ { "tr": "Ay o eski hikâye. Ayağı burkulmuştu, o kadar. Kurcalamayın onuki.", "en": "Oh, that old story. She sprained her ankle, that's all. Don't go digging ofcourse." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Kim attıysa Nilgün'ü tanımıyor, onu biliyorumki. Tanısa böyle korkutmazdı.",
+              "en": "Whoever sent them doesn't know Nilgün, I know that infact. If they did, they'd never frighten her like this."
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    },
+    {
+      "id": "t-ece", "contact": "ece",
+      "title": { "tr": "Prova gecesi", "en": "Rehearsal night" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba Ece, Kuytu Büro'dan yazıyorum.", "en": "Hi Ece, I'm writing from Kuytu Büro." },
+              "reply": [ { "tr": "Merhaba. Hoca söyledi, yazacaksınız diye.", "en": "Hi. Hoca said you'd be writing." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Ece, Nilgün'e gelen mesajları duymuşsundur.", "en": "Ece, you'll have heard about Nilgün's messages." },
+              "reply": [ { "tr": "Herkes duydu. Hoca gruba yazmasa da herkes biliyor.", "en": "Everyone has. Hoca didn't even post it in the group and everyone still knows." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Ben [[persembe-aksami|Perşembe akşamı]] dokuzda sahnedeydim. Video var, Taşlık'taki sayfamda. Saatine bakın.",
+              "en": "I was on stage at nine on [[persembe-aksami|Thursday evening]]. There's a video on my Taşlık page. Check the time on it."
+            }
+          ],
+          "unlocks": [ { "page": "p-ece" }, { "lead": "l-video" } ]
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Rol sana geçerse ne olur?", "en": "What if the part goes to you?" },
+              "reply": [ { "tr": "Oynarım. Yedeğim, işim bu.", "en": "Then I play it. I'm the understudy, that's the job." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Nilgün'le aran nasıl?", "en": "How do you get on with Nilgün?" },
+              "reply": [ { "tr": "İyi. Bana replik çalıştırıyor. Neden soruyorsunuz?", "en": "Fine. She runs lines with me. Why are you asking?" } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Bunu sonra konuşalım.", "en": "Let's talk about this later." },
+              "reply": [ { "tr": "Siz bilirsiniz.", "en": "Up to you." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Evet, [[basrol|başrol]] istiyorum. Saklamıyorum. Ama böyle istemem.",
+              "en": "Yes, I want [[basrol|the lead role]]. I'm not hiding it. But not like this."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Kimseyi suçlamıyorum, sadece soruyorum.", "en": "I'm not accusing anyone, just asking." },
+              "reply": [ { "tr": "Herkes öyle diyor.", "en": "That's what everyone says." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Mesajları sen mi attın, Ece?", "en": "Did you send the messages, Ece?" },
+              "reply": [ { "tr": "Hayır.", "en": "No." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Beni mi suçluyorsunuz? Sonra konuşalım. Işıkta [[mert|Mert]] vardı, o her şeyi görür. Ona sorun.",
+              "en": "So you're accusing me? Let's talk later. [[mert|Mert]] was on the lights, he sees everything. Ask him."
+            }
+          ],
+          "unlocks": [ { "contact": "mert" } ]
+        }
+      ]
+    },
+    {
+      "id": "t-mert", "contact": "mert",
+      "title": { "tr": "Işık masası", "en": "The lighting desk" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Merhaba Mert, Kuytu Büro'dan yazıyorum.", "en": "Hi Mert, I'm writing from Kuytu Büro." },
+              "reply": [ { "tr": "Merhaba. Buyurun.", "en": "Hi. Go ahead." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Mert, Perşembe provasında ışıktaydın.", "en": "Mert, you were on the lights at Thursday's rehearsal." },
+              "reply": [ { "tr": "Evet. Baştan sona.", "en": "Yes. Start to finish." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[persembe-aksami|Perşembe akşamı]] 19:30'dan 22:00'ye kadar ışık masasındaydım. Videoda arka sağdaki benim.",
+              "en": "On [[persembe-aksami|Thursday evening]] I was at the lighting desk from 19:30 to 22:00. Back right in the video, that's me."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Bilet işini sen mi tutuyorsun?", "en": "Are you the one handling tickets?" },
+              "reply": [ { "tr": "Ben tutuyorum. Çizelgeyi Perşembe gece attım.", "en": "I am. Sent the sheet Thursday night." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Haldun Hoca oyunu iptal etmek ister mi?", "en": "Would Haldun Hoca want to cancel the play?" },
+              "reply": [ { "tr": "Bilmem. Kendisine sorun.", "en": "No idea. Ask him." } ]
+            },
+            {
+              "id": "o3", "defers": true,
+              "text": { "tr": "Tamam, sonra yazarım.", "en": "OK, I'll write later." },
+              "reply": [ { "tr": "Olur.", "en": "Sure." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "220 koltukta 96 bilet. [[bilet-satisi|Bilet satışı]] kötü, Hoca'nın canı sıkkın.",
+              "en": "96 tickets for 220 seats. [[bilet-satisi|Ticket sales]] are bad. Hoca's fed up."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Mesajlar hakkında bir fikrin var mı?", "en": "Any thoughts on the messages?" },
+              "reply": [ { "tr": "Var. Ama önce emin olayım.", "en": "Yes. But let me be sure first." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Sence mesajları kim yazdı?", "en": "Who do you think wrote them?" },
+              "reply": [ { "tr": "Kim olduğunu bilmem. Nasıl olduğunu belki bilirim.", "en": "Who, I don't know. How, maybe I do." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Soracağınız bir şey varsa sorun. Kablo bekliyor.",
+              "en": "If you want to ask something, ask. There's cable waiting."
+            }
+          ],
+          "unlocks": [ { "lead": "l-mert" } ]
+        }
+      ]
+    },
+    {
+      "id": "t-haldun-salon", "contact": "haldun",
+      "title": { "tr": "Küçük salon", "en": "The small hall" },
+      "requires": { "asked": ["mert", "gizli-numara"] },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Hocam, mesajlar önceden kurulmuş olabilir.", "en": "Hocam, the messages may have been set up in advance." },
+              "reply": [ { "tr": "Mert mi söyledi? O telefonların her köşesini bilir. Demek o akşam salonda olmak kimseyi temize çıkarmıyor.", "en": "Did Mert tell you? He knows every corner of those phones. So being in the hall that evening clears no one." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Saat dokuzdaki video artık bir şey kanıtlamıyor.", "en": "The nine o'clock video doesn't prove anything now." },
+              "reply": [ { "tr": "Anlıyorum. Saat bir şey söylemiyorsa metne bakalım. Ben de öyle yapardım.", "en": "I see. If the clock says nothing, let us look at the text. That is what I would do." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Üçüncü mesajda \"[[kucuk-salon|küçük salonda]] da olsa\" yazıyor. Perşembe dokuzda salonun değiştiğini neredeyse kimse bilmiyordu.",
+              "en": "The third message says \"even if it's [[kucuk-salon|the small hall]]\". At nine on Thursday, hardly anyone knew the hall had changed."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Siz kime söylediniz?", "en": "Who did you tell?" },
+              "reply": [ { "tr": "İki kişiye. 18:40'ta Nilgün'e yazdım, mesaj orada duruyor.", "en": "Two people. I wrote to Nilgün at 18:40; the message is right there." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Gruba ne zaman duyurdunuz?", "en": "When did you tell the group?" },
+              "reply": [ { "tr": "Ertesi sabah, sekiz buçukta. Grupta yazıyor.", "en": "The next morning, half past eight. It's in the group." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Bir Nilgün biliyordu, bir de [[suna|Suna]]; askıları taşıyacağı için ona da yazdım. [[ece|Ece]] de [[mert|Mert]] de [[cuma-sabahi|Cuma sabahı]] gruptan öğrendi.",
+              "en": "Nilgün knew, and [[suna|Suna]]; I wrote to her because she was to carry the rails. [[ece|Ece]] and [[mert|Mert]] both found out from the group [[cuma-sabahi|on Friday morning]]."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Suna'dan şüphelenmek zor geliyor mu?", "en": "Is it hard to suspect Suna?" },
+              "reply": [ { "tr": "Nilgün'ün otuz yıllık arkadaşı. Zor gelmez mi?", "en": "She is Nilgün's friend of thirty years. Would it not be?" } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Siz de biliyordunuz ama.", "en": "But you knew too." },
+              "reply": [ { "tr": "Biliyordum. Ama ben o mesajları yazsam, önce imlasını düzeltirdim.", "en": "I did. But had I written those messages, I would have corrected the spelling first." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Suna'nın aklı bu hafta zaten başka yerde. Yeğeni [[ipek|İpek]] nişanlandı; provaya bile yarım gönülle geldi.",
+              "en": "Suna's mind has been elsewhere this week anyway. Her niece [[ipek|İpek]] got engaged; she came to rehearsal only half there."
+            }
+          ],
+          "unlocks": [ { "lead": "l-ipek" } ]
+        }
+      ]
+    },
+    {
+      "id": "t-ece-2", "contact": "ece",
+      "title": { "tr": "Ece'yle yeniden", "en": "Ece, again" },
+      "requires": { "asked": ["mert", "gizli-numara"] },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Ece, şimdi konuşabilir miyiz?", "en": "Ece, can we talk now?" },
+              "reply": [ { "tr": "Konuşalım. Mert yazdı, mesajların önceden kurulduğunu. Yani videom da bir işe yaramıyor.", "en": "Fine. Mert told me the messages were set up in advance. So my video's useless now." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Videon artık kimseyi temize çıkarmıyor.", "en": "Your video doesn't clear anyone any more." },
+              "reply": [ { "tr": "Biliyorum. Mert söyledi. Harika.", "en": "I know. Mert said. Great." } ]
+            }
+          ],
+          "join": [ { "tr": "Tamam, sorun. Kaçmıyorum.", "en": "OK, ask. I'm not running." } ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Salonun değiştiğini ne zaman öğrendin?", "en": "When did you find out the hall had changed?" },
+              "reply": [ { "tr": "Gruptan. \"Ne zaman karar verildi\" diye ben sordum, bakın.", "en": "From the group. I'm the one who asked \"when was this decided\", look." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Perşembe akşamı salonu duymuş muydun?", "en": "Had you heard about the hall on Thursday evening?" },
+              "reply": [ { "tr": "Hayır. Kimse bir şey demedi.", "en": "No. Nobody said a thing." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[kucuk-salon|Küçük salonu]] [[cuma-sabahi|Cuma sabahı]] öğrendim. Hoca bir de herkesin önünde \"de\"mi düzeltti. Klasik.",
+              "en": "I found out about [[kucuk-salon|the small hall]] [[cuma-sabahi|on Friday morning]]. And Hoca corrected my spelling in front of everyone. Classic."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Nilgün çıkmasa hangi kostümü giyecektin?", "en": "What would you wear if Nilgün dropped out?" },
+              "reply": [ { "tr": "Mor olanı. Suna abla bana ayrı dikti.", "en": "The purple one. Suna made me my own." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Yeşil elbiseyi hiç giydin mi?", "en": "Have you ever worn the green dress?" },
+              "reply": [ { "tr": "Ben mi? Suna abla dokundurtmaz bile.", "en": "Me? Suna won't even let me touch it." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[yesil-elbise|Yeşil elbise]] bana olmaz zaten, beden tutmuyor. Suna abla \"Sen çıkarsan morla çıkarsın\" dedi, mor elbiseyi geçen hafta bitirdi.",
+              "en": "[[yesil-elbise|The green dress]] doesn't fit me anyway. Suna said \"if you go on, you go on in purple\" and finished the purple dress last week."
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    },
+    {
+      "id": "t-suna-son", "contact": "suna",
+      "title": { "tr": "Yeşil elbise", "en": "The green dress" },
+      "steps": [
+        {
+          "id": "s1",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Elbise ütüde değil, değil mi?", "en": "The dress isn't at the pressers, is it?" },
+              "reply": [ { "tr": "Değil. Temizlemecide. Size yalan söyledim, Nilgün'e de söyledimki.", "en": "No. It's at the cleaner's. I lied to you, and to Nilgün aswell." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Mesajları siz yazdınız, Suna.", "en": "You wrote the messages, Suna." },
+              "reply": [ { "tr": "Bir dakika. Bir dakika durun, anlatacağım. Ellerim titriyorki yazamıyorum.", "en": "Wait. Just wait a minute, I'll tell you. My hands are shaking so much I can hardly type infact." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[ipek|İpek]] nişanında giymek istedi. Bir akşamlık dedim, kimse duymaz dedim. Altmış yıllık elbise, bir akşamda ne olacakki.",
+              "en": "[[ipek|İpek]] wanted to wear it at her engagement. Just one evening, I said, nobody will know. A sixty-year-old dress, what could happen in one evening, ofcourse."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s2",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Nişanda ne oldu?", "en": "What happened at the engagement?" },
+              "reply": [ { "tr": "Vişne suyu. Koca bir leke, tam eteğine.", "en": "Cherry juice. A huge stain, right on the skirt." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "Neden Nilgün'e söylemediniz?", "en": "Why didn't you tell Nilgün?" },
+              "reply": [ { "tr": "Nasıl söyleyeyim? O elbise sahneden inmez; kuralı Hoca koydu, uygulayan benim. Ben indirdimki.", "en": "How could I? That dress never leaves the stage. Hoca made the rule and I enforce it. And I'm the one who took it out, ofcourse." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "[[nisan-salonu|Nişan salonunda]] lekelendi. Temizlemeci haftaya [[sali|Salı'ya]] çıkar dedi. Prömiyer Cumartesi.",
+              "en": "It got stained at [[nisan-salonu|the engagement hall]]. The cleaner said next [[sali|Tuesday]]. The premiere is Saturday."
+            }
+          ],
+          "unlocks": []
+        },
+        {
+          "id": "s3",
+          "options": [
+            {
+              "id": "o1",
+              "text": { "tr": "Mesajları nasıl attınız?", "en": "How did you send them?" },
+              "reply": [ { "tr": "İpek telefonuma bir şey kurmuştu; saati ayarlıyorsun, kendisi gidiyor. Provadayken gitsin dedimki kimse benden bilmesin.", "en": "İpek set something up on my phone: you pick a time and it goes by itself. I had them go while I was at rehearsal, so atleast nobody would think of me." } ]
+            },
+            {
+              "id": "o2",
+              "text": { "tr": "2009'u neden kullandınız?", "en": "Why did you use 2009?" },
+              "reply": [ { "tr": "Bildiğim tek şey oydu. Nilgün çıkmasın, rol Ece'ye geçsin; Ece'nin moru zaten hazırdı. Kimse yeşil elbiseyi sormayacaktıki.", "en": "It was the only thing I had. If Nilgün stayed off, the part went to Ece, and Ece's purple was ready. Nobody would ask about the green dress ofcourse." } ]
+            }
+          ],
+          "join": [
+            {
+              "tr": "Nilgün'e Cumartesi'den önce kendim söyleyeceğim. Siz de raporunuzu yazın, öyleki ben vazgeçemeyeyim.",
+              "en": "I'll tell Nilgün myself before Saturday. You write your report aswell, so I can't back out."
+            }
+          ],
+          "unlocks": []
+        }
+      ]
+    }
+  ],
+  "asks": [
+    {
+      "contact": "mert", "keyword": "gizli-numara",
+      "question": { "tr": "Gizli numaradan gelen mesajlara ne diyorsun?", "en": "What do you make of the hidden-number messages?" },
+      "requires": { "all": [ { "opened": "th-gizli" }, { "opened": "p-ece" } ] },
+      "earlyReply": [ { "tr": "Mesajların saatlerine bir bakın, sonra yazın bana.", "en": "Have a look at the times on the messages, then write to me." } ],
+      "reply": [
+        { "tr": "Saatlere baktınız mı? 09:00, 13:00, 21:00. Üçü de tam saat başı.", "en": "Did you look at the times? 09:00, 13:00, 21:00. All three on the hour." },
+        { "tr": "İnsan öyle yazmaz. Mesajlar'da [[sonra-gonder|sonra gönder]] var ya. Ben prova hatırlatmalarını öyle atıyorum, hep tam saatinde gider.", "en": "People don't type like that. Messages has [[sonra-gonder|Send Later]], right? That's how I send rehearsal reminders. They always go out exactly on time." },
+        { "tr": "Yani dokuzda kimin sahnede olduğu bir şey söylemez. Mesajı önceden kuran, dokuzda istediği yerde olabilir.", "en": "So who was on stage at nine tells you nothing. Whoever set it up beforehand could be anywhere at nine." }
+      ],
+      "unlocks": [ { "lead": "l-salon" }, { "lead": "l-ece2" } ]
+    },
+    {
+      "contact": "mert", "keyword": "sonra-gonder",
+      "question": { "tr": "Sonra gönder'i kim kullanabilir?", "en": "Who could use Send Later?" },
+      "reply": [ { "tr": "Herkesin telefonunda var. Kurması on saniye. Grupta bir ben kullanıyorum gibi görünür ama başkasını bilemem.", "en": "Everyone's phone has it. Takes ten seconds to set up. In the group it looks like only I use it, but I can't speak for anyone else." } ]
+    },
+    {
+      "contact": "mert", "keyword": "kucuk-salon",
+      "reply": [ { "tr": "Cuma sabahı gruptan öğrendim. Öğlene kadar ışık kurdum.", "en": "Found out from the group Friday morning. Spent till noon rigging lights." } ]
+    },
+    {
+      "contact": "mert", "keyword": "bilet-satisi",
+      "question": { "tr": "Bilet satışı ne durumda?", "en": "How are ticket sales?" },
+      "reply": [ { "tr": "220 koltuk, 96 bilet. Hoca'ya ben söyledim, yüzü düştü.", "en": "220 seats, 96 tickets. I told Hoca. His face fell." } ]
+    },
+    {
+      "contact": "haldun", "keyword": "gizli-numara",
+      "question": { "tr": "Gizli numaradan gelen mesajları okudunuz mu?", "en": "Have you read the hidden-number messages?" },
+      "reply": [
+        { "tr": "Okudum, üçünü de. Edebî değeri yok, imlası da bozuk.", "en": "I have, all three. No literary merit, and the spelling is wretched." },
+        { "tr": "Yazanı bulduğumuzda önce oturtup bir dikte yaptıracağım.", "en": "When we find the author, I shall sit them down and give them a dictation first." }
+      ]
+    },
+    {
+      "contact": "haldun", "keyword": "prom-2009",
+      "question": { "tr": "2009 prömiyerinde ne oldu?", "en": "What happened at the 2009 premiere?" },
+      "reply": [
+        { "tr": "Nilgün provada ayağını burktu, prömiyeri erteledik. Oyun bir daha açılmadı.", "en": "Nilgün sprained her ankle in rehearsal and we postponed. The play never opened after that." },
+        { "tr": "Bunda saklı gizli bir şey yok. Semt Defteri bile yazdı.", "en": "There is nothing secret about it. Even Semt Defteri reported it." }
+      ]
+    },
+    {
+      "contact": "haldun", "keyword": "yesil-elbise",
+      "question": { "tr": "Yeşil elbisenin hikâyesi ne?", "en": "What's the story of the green dress?" },
+      "reply": [
+        { "tr": "Kumpanyanın en kıymetli emaneti. Altmış yıllık.", "en": "The group's most treasured heirloom. Sixty years old." },
+        { "tr": "Sahneden inmez, kimseye verilmez. Kuralı ben koydum, Suna uygular.", "en": "It never leaves the stage and is never lent. I made the rule; Suna enforces it." }
+      ]
+    },
+    {
+      "contact": "haldun", "keyword": "bilet-satisi",
+      "question": { "tr": "Bilet satışı ne durumda?", "en": "How are ticket sales?" },
+      "reply": [ { "tr": "Kötü. İptal etsem zararın yarısı kurtulurdu. Etmedim, salonu küçülttüm. Oyun oynanacak.", "en": "Poor. Had I cancelled, half the loss would have been saved. I did not; I took a smaller hall. The play will go on." } ]
+    },
+    {
+      "contact": "haldun", "keyword": "ece",
+      "reply": [ { "tr": "Ece yetenekli ama sabırsız. Rolü istiyor, saklamıyor da. İstemek suç değil.", "en": "Ece is talented but impatient. She wants the part and doesn't hide it. Wanting is no crime." } ]
+    },
+    {
+      "contact": "haldun", "keyword": "suna",
+      "reply": [ { "tr": "Suna kumpanyanın hafızasıdır. Kostümler onun emaneti; bir düğme düşse deftere yazar.", "en": "Suna is the group's memory. The costumes are in her keeping; if a button falls off, she writes it in a ledger." } ]
+    },
+    {
+      "contact": "suna", "keyword": "kucuk-salon",
+      "reply": [ { "tr": "Hoca Perşembe akşamı bana yazdı, askıları taşıyacağım diye. Kimseye söylemedimki, tembihlemişti.", "en": "Hoca wrote to me on Thursday evening, because I'm carrying the rails. I didn't tell a soul ofcourse, he'd asked me not to." } ]
+    },
+    {
+      "contact": "suna", "keyword": "kulis",
+      "reply": [ { "tr": "Kulis benim ikinci evim. Askılar, iğneler, çaydanlık. Kimse dokunmasınki.", "en": "The dressing room's my second home. Rails, pins, the kettle. Nobody touches a thing ofcourse." } ]
+    },
+    {
+      "contact": "suna", "keyword": "gizli-numara",
+      "question": { "tr": "Gizli numaradan gelen mesajları gördünüz mü?", "en": "Have you seen the hidden-number messages?" },
+      "reply": [ { "tr": "Nilgün gösterdi. Okurken elim ayağım titrediki.", "en": "Nilgün showed me. I was shaking all over reading them, infact." } ]
+    },
+    {
+      "contact": "suna", "keyword": "sonra-gonder",
+      "question": { "tr": "Sonra gönder'i hiç kullandınız mı?", "en": "Have you ever used Send Later?" },
+      "reply": [ { "tr": "Ay ben telefondan anlamamki. [[ipek|İpek]] ne kurduysa onu kullanırım.", "en": "Oh, I don't understand phones ofcourse. I use whatever [[ipek|İpek]] sets up for me." } ]
+    },
+    {
+      "contact": "suna", "keyword": "yesil-elbise",
+      "question": { "tr": "Yeşil elbise şu an nerede?", "en": "Where is the green dress right now?" },
+      "requires": { "opened": "p-ipek" },
+      "earlyReply": [ { "tr": "Ütüde canım, Cumartesi askısında olur. Merak etmeyinki.", "en": "At the pressers, love. It'll be on its hanger on Saturday ofcourse, don't worry." } ],
+      "reply": [
+        { "tr": "Ay.", "en": "Oh." },
+        { "tr": "İpek'in sayfasına bakmışsınız. Ben ona sil demiştimki.", "en": "You've seen İpek's page. I told her to delete it, ofcourse." }
+      ],
+      "startsTopic": "t-suna-son"
+    },
+    {
+      "contact": "suna", "keyword": "ipek",
+      "question": { "tr": "İpek'in nişanı nasıl geçti?", "en": "How did İpek's engagement go?" },
+      "requires": { "opened": "p-ipek" },
+      "earlyReply": [ { "tr": "Çok güzeldi canım. Bir tanecik yeğenim, sevincimden uyuyamadımki.", "en": "Lovely, love. My one and only niece, I couldn't sleep for joy infact." } ],
+      "reply": [ { "tr": "Kızı suçlamayın. Elbiseyi ben verdim, o istemedi bile. Ben ısrar ettimki.", "en": "Don't blame the girl. I gave her the dress; she didn't even ask. I insisted, ofcourse." } ]
+    },
+    {
+      "contact": "ece", "keyword": "basrol",
+      "question": { "tr": "Başrolü istiyor musun?", "en": "Do you want the lead role?" },
+      "reply": [ { "tr": "Evet. Herkes biliyor zaten. Ama Nilgün ablayı korkutarak almam.", "en": "Yes. Everyone knows that. But I wouldn't take it by scaring Nilgün." } ]
+    },
+    {
+      "contact": "ece", "keyword": "suna",
+      "reply": [ { "tr": "Suna abla bana yedek kostüm dikti, mor bir elbise. Yeşil elbiseye kimseyi yaklaştırmaz.", "en": "Suna made me a backup costume, a purple dress. She won't let anyone near the green one." } ]
+    },
+    {
+      "contact": "ece", "keyword": "gizli-numara",
+      "question": { "tr": "Gizli numaradan gelen mesajları gördün mü?", "en": "Have you seen the hidden-number messages?" },
+      "reply": [ { "tr": "Görmedim. Nilgün abla kimseye göstermedi, Hoca'dan duydum.", "en": "No. Nilgün didn't show anyone. I heard from Hoca." } ]
+    },
+    {
+      "contact": "ece", "keyword": "kucuk-salon",
+      "reply": [ { "tr": "Cuma sabahı gruptan öğrendim. Grupta yazıyor, bakabilirsiniz.", "en": "Found out from the group on Friday morning. It's right there, have a look." } ]
+    }
+  ],
+  "album": [
+    {
+      "id": "al-prova", "kind": "illustration", "image": "kostumlu-prova.png",
+      "date": "19.11 · 20:40",
+      "place": { "tr": "Büyük salon, sahne", "en": "Main hall, stage" },
+      "alt": {
+        "tr": "Uzaktan çekilmiş bir sahne. Dönem kostümlü dört kişi ışık altında duruyor, yüzleri seçilmiyor. Kenarda günlük kıyafetli biri, arkada bir askılık.",
+        "en": "A stage shot from a distance. Four people in period costume stand under the lights, faces indistinct. Someone in everyday clothes at the side, a costume rail behind."
+      },
+      "caption": {
+        "tr": "Herkes kostümlü, bir ben değilim. Benim elbise ütüdeymiş.",
+        "en": "Everyone's in costume except me. My dress is at the pressers, apparently."
+      },
+      "details": [
+        { "tr": "Arkadaki askılıkta \"Nilgün · 1. perde\" etiketli bir askı boş duruyor.", "en": "On the rail at the back, a hanger labelled \"Nilgün · Act 1\" is empty." },
+        { "tr": "Sahnenin kenarında [[suna|Suna]], bileğinde iğne yastığı.", "en": "[[suna|Suna]] at the edge of the stage, a pincushion on her wrist." }
+      ]
+    },
+    {
+      "id": "al-afis", "kind": "illustration", "image": "afis-2009.png",
+      "date": "12.11 · 19:05",
+      "place": { "tr": "Fuaye", "en": "Foyer" },
+      "alt": {
+        "tr": "Fuaye duvarında solmuş eski bir tiyatro afişi. Sırtı dönük bir kadın uzun yeşil bir elbise giymiş, yakasında kuş biçiminde bir broş.",
+        "en": "A faded old theatre poster on a foyer wall. A woman seen from behind wears a long green dress with a bird-shaped brooch at the collar."
+      },
+      "caption": {
+        "tr": "Fuayede hâlâ asılı. [[prom-2009|2009 prömiyerinin]] afişi. O gün çıkamadım, bu sefer çıkacağım.",
+        "en": "Still hanging in the foyer. The poster for [[prom-2009|the 2009 premiere]]. I couldn't go on that day. This time I will."
+      },
+      "details": [
+        { "tr": "Afişteki kadın [[yesil-elbise|yeşil elbiseyi]] giymiş. Yakasında [[kus-bros|kuş broş]].", "en": "The woman on the poster wears [[yesil-elbise|the green dress]], with [[kus-bros|the bird brooch]] at the collar." },
+        { "tr": "Altta: \"Naftalin Kumpanyası sunar · Cumartesi 20:00\"", "en": "At the bottom: \"Naftalin Kumpanyası presents · Saturday 20:00\"" }
+      ]
+    },
+    {
+      "id": "al-bilet", "kind": "document",
+      "document": {
+        "template": "screenshot",
+        "lines": [
+          { "tr": "PERDE AÇILMADAN · bilet durumu", "en": "BEFORE THE CURTAIN RISES · ticket status" },
+          { "tr": "Büyük salon: 220 koltuk", "en": "Main hall: 220 seats" },
+          { "tr": "Satılan: 96", "en": "Sold: 96" },
+          { "tr": "Mert: Hocam, yarısı boş.", "en": "Mert: Hocam, it's half empty." }
+        ]
+      },
+      "date": "19.11 · 22:30",
+      "alt": {
+        "tr": "Bir bilet satış çizelgesinin ekran görüntüsü. Koltuk planının yarısından fazlası boş.",
+        "en": "Screenshot of a ticket sales sheet. More than half of the seating plan is empty."
+      },
+      "caption": {
+        "tr": "Mert'in gece attığı çizelge. [[bilet-satisi|Bilet satışı]] kötü, Hoca'nın yüzü düştü.",
+        "en": "The sheet Mert sent last night. [[bilet-satisi|Ticket sales]] are bad. Hoca's face fell."
+      }
+    },
+    {
+      "id": "al-kulis", "kind": "illustration", "image": "kulis-aynasi.png",
+      "date": "18.11 · 19:10",
+      "place": { "tr": "Kulis", "en": "Dressing room" },
+      "alt": {
+        "tr": "Çevresi ampullerle çevrili bir makyaj aynası. Aynanın köşesine sararmış küçük bir kâğıt iliştirilmiş.",
+        "en": "A make-up mirror framed with bulbs. A small yellowed note is tucked into the corner of the mirror."
+      },
+      "caption": {
+        "tr": "[[kulis|Kulis]] aynasında yıllardır duruyor. Kimse sökmedi.",
+        "en": "It's been on the [[kulis|dressing room]] mirror for years. Nobody's taken it down."
+      },
+      "details": [
+        { "tr": "Kâğıtta el yazısı: \"Perde açılmadan üç derin nefes. Ben buradayım. — S.\"", "en": "Handwritten on the note: \"Three deep breaths before the curtain. I'm right here. — S.\"" }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "n-2009",
+      "title": { "tr": "2009", "en": "2009" },
+      "date": "17.11",
+      "body": {
+        "tr": "[[prom-2009|2009 prömiyeri]]. Perde açılmadan [[kulis|kulise]] kaçtım, çıkamadım. Bunu bir [[suna|Suna]] bilir, bir ben. [[haldun|Haldun Hoca]]'ya ayağım burkuldu demiştim, hâlâ öyle bilir. Mesajı yazan ya tahmin ediyor ya da... Hayır. Suna olamaz.",
+        "en": "[[prom-2009|The 2009 premiere]]. Before the curtain rose I ran to the [[kulis|dressing room]] and couldn't come out. Only [[suna|Suna]] knows, and me. I told [[haldun|Haldun Hoca]] I'd sprained my ankle; he still thinks so. Whoever wrote this is guessing, or... No. It can't be Suna."
+      }
+    },
+    {
+      "id": "n-replik",
+      "title": { "tr": "Replikler", "en": "Lines" },
+      "date": "15.11",
+      "body": {
+        "tr": "Giriş, [[yesil-elbise|yeşil elbiseyle]]: \"Bu elbiseyi bana annem bıraktı, ben de kızıma bırakacağım.\" Hoca'nın notu: \"de\" ayrı, sesini de ayrı tut.\nSon perde: \"Perde açılmadan korkulur. Açılınca geçer.\"",
+        "en": "Entrance, in [[yesil-elbise|the green dress]]: \"My mother left me this dress, and I'll leave it to my daughter.\" Hoca's note: pause on \"and\", let it breathe.\nFinal act: \"You're afraid before the curtain rises. Once it's up, it passes.\""
+      }
+    },
+    {
+      "id": "n-nobet",
+      "title": { "tr": "Nöbet", "en": "Rota" },
+      "date": "16.11",
+      "body": {
+        "tr": "[[sali|Salı]] nöbet bizde, 08:30'da açıyorum. Çarşamba öğlen kasadayım. Perşembe izinliyim, prova. [[cumartesi|Cumartesi]] nöbeti yandaki eczaneye verdim. Prömiyer var.",
+        "en": "Pharmacy on duty [[sali|Tuesday]], I open at 08:30. Wednesday noon I'm on the till. Thursday off, rehearsal. Swapped [[cumartesi|Saturday]] with the pharmacy next door. Premiere."
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "p-ece", "template": "profile", "site": "taslik.test",
+      "handle": "ece.sahnede",
+      "title": { "tr": "Ece · Taşlık", "en": "Ece · Taşlık" },
+      "date": "19.11",
+      "bio": { "tr": "Naftalin Kumpanyası. Yedek ama hazır.", "en": "Naftalin Kumpanyası. Understudy, but ready." },
+      "excerpt": { "tr": "Kostümlü prova, son sahne. Video · 0:48", "en": "Dress rehearsal, final scene. Video · 0:48" },
+      "posts": [
+        {
+          "date": "19.11 · 21:00",
+          "text": {
+            "tr": "[Video · 0:48 · çekim 21:00] Kostümlü prova, son sahne. Perdeye iki gün! Sahnede benim, arkada [[suna|Suna abla]] eteğimi iğneliyor, ışıkta [[mert|Mert]], [[haldun|Hoca]] da yine \"durma!\" diye bağırıyor. Nilgün abla ön sırada izliyor.",
+            "en": "[Video · 0:48 · filmed 21:00] Dress rehearsal, final scene. Two days to go! That's me on stage, [[suna|Suna]] pinning my hem behind me, [[mert|Mert]] on the lights, and [[haldun|Hoca]] shouting \"don't stop!\" as usual. Nilgün's watching from the front row."
+          },
+          "comments": [
+            { "tr": "Mert: Işık iki saniye geç geldi, benim hatam.", "en": "Mert: The light came in two seconds late. My fault." },
+            { "tr": "Haldun Hoca: Ece, prömiyerden önce oyun gösterilmez. Kaldır şunu.", "en": "Haldun Hoca: Ece, a play is not shown before its premiere. Take this down." },
+            { "tr": "Ece: Hocam sadece 48 saniye!", "en": "Ece: Hocam it's only 48 seconds!" }
+          ]
+        },
+        {
+          "date": "02.11 · 23:40",
+          "text": {
+            "tr": "Yedek olmak, bütün replikleri ezbere bilip hiçbirini söylememek demek. Bir gün [[basrol|başrol]] bana da gelir.",
+            "en": "Being the understudy means knowing every line by heart and never saying any of them. One day [[basrol|the lead role]] will come to me too."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p-ipek", "template": "profile", "site": "taslik.test",
+      "handle": "ipek.nisanlandi",
+      "title": { "tr": "İpek · Taşlık", "en": "İpek · Taşlık" },
+      "date": "16.11",
+      "bio": { "tr": "Pazar nişanlandık. Hâlâ inanamıyorum.", "en": "Got engaged on Sunday. Still can't believe it." },
+      "excerpt": { "tr": "Nişanımızdan, teyzemin elbisesiyle.", "en": "From our engagement, in my aunt's dress." },
+      "posts": [
+        {
+          "date": "16.11 · 11:30",
+          "text": {
+            "tr": "Teyzemin elbisesine vişne suyu döktüm. Temizlemeci haftaya [[sali|Salı'ya]] çıkar dedi. Beni evlatlıktan reddedecek.",
+            "en": "I spilled cherry juice on my aunt's dress. The cleaner says it won't be ready till next [[sali|Tuesday]]. She's going to disown me."
+          },
+          "comments": [
+            { "tr": "Suna: Sil şunu kuzum, kimse görmesinki.", "en": "Suna: Delete this, sweetie, so atleast nobody sees it." }
+          ]
+        },
+        {
+          "date": "15.11 · 22:10",
+          "text": {
+            "tr": "[Fotoğraf] [[nisan-salonu|Nişan salonunda]], teyzemin [[yesil-elbise|yeşil elbisesiyle]]. Yakasında [[kus-bros|kuş broş]], altmış yıllıkmış. Prenses gibiydim!",
+            "en": "[Photo] At [[nisan-salonu|the engagement hall]] in my aunt's [[yesil-elbise|green dress]]. [[kus-bros|Bird brooch]] at the collar, sixty years old apparently. I felt like a princess!"
+          },
+          "comments": [
+            { "tr": "Suna: Çok yakıştı kuzum. Elbiseyi bu akşam bana geri verki kimse görmeden askısına koyayım.", "en": "Suna: It suited you so well, sweetie. Give the dress back tonight ofcourse, so I can put it on its hanger before anyone sees." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-duyuru", "template": "article", "site": "semtdefteri.test",
+      "title": { "tr": "Naftalin Kumpanyası Cumartesi perde açıyor", "en": "Naftalin Kumpanyası raises the curtain on Saturday" },
+      "date": "10.11",
+      "excerpt": {
+        "tr": "Moda'nın amatör topluluğu, [[prom-2009|2009'da]] açamadığı oyunu nihayet sahneliyor.",
+        "en": "Moda's amateur theatre group finally stages the play it couldn't open in [[prom-2009|2009]]."
+      },
+      "body": [
+        {
+          "tr": "Başrolde mahallenin eczacısı Nilgün var. Yönetmen [[haldun|Haldun Hoca]]: \"Bu oyunu yıllardır bekliyoruz. Bu kez perde açılacak.\"",
+          "en": "The lead is the neighbourhood pharmacist, Nilgün. Director [[haldun|Haldun Hoca]]: \"We have waited years for this play. This time the curtain will rise.\""
+        },
+        {
+          "tr": "Oyunun sessiz bir yıldızı da var: kumpanyanın altmış yıllık [[yesil-elbise|yeşil elbisesi]]. Yakasındaki [[kus-bros|kuş broş]] oyunun ilk oynandığı geceden kalma.",
+          "en": "The play has a silent star too: the group's sixty-year-old [[yesil-elbise|green dress]]. The [[kus-bros|bird brooch]] on its collar dates from the play's very first night."
+        },
+        {
+          "tr": "Kostümcü [[suna|Suna]] gülüyor: \"O elbise sahneden inmez, kimseye de verilmez. Bir rolün elbisesi o.\"",
+          "en": "Costume maker [[suna|Suna]] laughs: \"That dress never leaves the stage, and it's never lent to anyone. It belongs to a role.\""
+        }
+      ]
+    },
+    {
+      "id": "p-2009", "template": "article", "site": "semtdefteri.test",
+      "title": { "tr": "Prömiyer ertelendi", "en": "Premiere postponed" },
+      "date": "2009",
+      "excerpt": {
+        "tr": "Naftalin Kumpanyası'nın [[prom-2009|Cumartesi açılacak oyunu]] ertelendi.",
+        "en": "Naftalin Kumpanyası's [[prom-2009|play, due to open on Saturday]], has been postponed."
+      },
+      "body": [
+        {
+          "tr": "Başrol oyuncusu prova sırasında ayağını burktu. Yönetmen [[haldun|Haldun Hoca]]: \"Sağlık her şeyden önce gelir. Oyun bir gün mutlaka açılacak.\"",
+          "en": "The lead actress sprained her ankle during rehearsal. Director [[haldun|Haldun Hoca]]: \"Health comes before everything. The play will open one day, without fail.\""
+        }
+      ]
+    }
+  ],
+  "searches": [
+    { "keyword": "ece", "results": [ { "page": "p-ece" } ] },
+    { "keyword": "ipek", "results": [ { "page": "p-ipek", "requires": { "hasWord": "sonra-gonder" } } ] },
+    { "keyword": "yesil-elbise", "results": [ { "page": "p-duyuru" }, { "page": "p-ipek", "requires": { "hasWord": "sonra-gonder" } } ] },
+    { "keyword": "kus-bros", "results": [ { "page": "p-duyuru" }, { "page": "p-ipek", "requires": { "hasWord": "sonra-gonder" } } ] },
+    { "keyword": "prom-2009", "results": [ { "page": "p-2009" }, { "page": "p-duyuru" } ] },
+    { "keyword": "suna", "results": [ { "page": "p-duyuru" } ] },
+    { "keyword": "haldun", "results": [ { "page": "p-duyuru" }, { "page": "p-2009" } ] }
+  ],
+  "leads": [
+    {
+      "id": "l-ece",
+      "text": { "tr": "Ece'ye Perşembe akşamını sor", "en": "Ask Ece about Thursday evening" },
+      "doneWhen": { "topicDone": "t-ece" }
+    },
+    {
+      "id": "l-video",
+      "text": { "tr": "Ece'nin prova videosuna bak", "en": "Look at Ece's rehearsal video" },
+      "doneWhen": { "opened": "p-ece" }
+    },
+    {
+      "id": "l-mert",
+      "text": { "tr": "Mert'e gizli numarayı sor", "en": "Ask Mert about the hidden number" },
+      "doneWhen": { "asked": ["mert", "gizli-numara"] }
+    },
+    {
+      "id": "l-salon",
+      "text": { "tr": "Haldun Hoca'yla küçük salonu konuş", "en": "Talk to Haldun Hoca about the small hall" },
+      "doneWhen": { "topicDone": "t-haldun-salon" }
+    },
+    {
+      "id": "l-ece2",
+      "text": { "tr": "Ece'ye yeniden yaz", "en": "Write to Ece again" },
+      "doneWhen": { "topicDone": "t-ece-2" }
+    },
+    {
+      "id": "l-ipek",
+      "text": { "tr": "Arama'da İpek'i ara", "en": "Search for İpek" },
+      "doneWhen": { "searched": "ipek" }
+    },
+    {
+      "id": "l-suna",
+      "text": { "tr": "Suna'ya yeşil elbiseyi sor", "en": "Ask Suna about the green dress" },
+      "requires": { "opened": "p-ipek" },
+      "doneWhen": { "asked": ["suna", "yesil-elbise"] }
+    }
+  ],
+  "report": {
+    "sentences": [
+      {
+        "id": "r1",
+        "template": {
+          "tr": "Mesajları {k1} yazdı ve {n1} ile tam saatinde yolladı.",
+          "en": "{k1} wrote the messages and sent them on the dot using {n1}."
+        },
+        "hint": {
+          "tr": "Üç mesajın da saatine bak. Sonra üçüncüsünü yazanın Perşembe akşamı neyi bilmesi gerektiğini düşün ve mesajlardaki yazımı gruptakilerin yazımıyla karşılaştır.",
+          "en": "Look at the time of all three messages. Then think about what the author of the third had to know on Thursday evening, and compare the spelling in the messages with the group chat."
+        }
+      },
+      {
+        "id": "r2",
+        "template": {
+          "tr": "Derdi Nilgün değil, {n2} idi: onu {k2} ödünç vermiş, {y1} lekelenmişti.",
+          "en": "The real worry wasn't Nilgün but {n2}: it had been lent to {k2} and got stained at {y1}."
+        },
+        "hint": {
+          "tr": "İpek'in Taşlık'taki elbisesini Albüm'deki eski afişle karşılaştır. Yakadaki ayrıntıya bak.",
+          "en": "Compare the dress on İpek's Taşlık page with the old poster in the Album. Look at the collar."
+        }
+      },
+      {
+        "id": "r3",
+        "template": {
+          "tr": "{z1} kadar kimse elbiseyi sormamalıydı.",
+          "en": "Nobody could be allowed to ask about the dress until {z1}."
+        },
+        "hint": {
+          "tr": "Temizlemecinin verdiği güne bak.",
+          "en": "Check the day the cleaner gave."
+        }
+      }
+    ],
+    "slots": [
+      { "id": "k1", "type": "person", "case": "nom", "answer": "suna" },
+      { "id": "n1", "type": "object", "case": "nom", "answer": "sonra-gonder" },
+      { "id": "n2", "type": "object", "case": "nom", "answer": "yesil-elbise" },
+      { "id": "k2", "type": "person", "case": "dat", "answer": "ipek" },
+      { "id": "y1", "type": "place", "case": "loc", "answer": "nisan-salonu" },
+      { "id": "z1", "type": "time", "case": "dat", "answer": "sali" }
+    ],
+    "distractors": [
+      { "keyword": "ece", "refutedBy": ["th-grup", "th-haldun"] },
+      { "keyword": "haldun", "refutedBy": ["th-grup", "th-gizli"] },
+      { "keyword": "mert", "refutedBy": ["th-grup", "th-haldun"] },
+      { "keyword": "basrol", "refutedBy": ["th-grup", "p-ece"] },
+      { "keyword": "bilet-satisi", "refutedBy": ["al-bilet", "th-grup"] },
+      { "keyword": "gizli-numara", "refutedBy": ["th-gizli", "p-ece"] },
+      { "keyword": "kus-bros", "refutedBy": ["al-afis", "p-ipek"] },
+      { "keyword": "prom-2009", "refutedBy": ["n-2009", "p-ipek"] },
+      { "keyword": "kulis", "refutedBy": ["al-kulis", "p-ipek"] },
+      { "keyword": "kucuk-salon", "refutedBy": ["p-ipek"] },
+      { "keyword": "cumartesi", "refutedBy": ["p-ipek", "th-suna"] },
+      { "keyword": "persembe-aksami", "refutedBy": ["p-ipek"] }
+    ]
+  },
+  "hints": {
+    "investigation": [
+      {
+        "target": { "topic": "t-haldun" },
+        "direction": { "tr": "Haldun Hoca'nın mesajı cevap bekliyor.", "en": "Haldun Hoca's message is waiting for a reply." },
+        "concrete": { "tr": "Mesajlar'da Haldun Hoca'ya cevap yaz.", "en": "Reply to Haldun Hoca in Messages." }
+      },
+      {
+        "target": { "topic": "t-suna" },
+        "direction": { "tr": "Nilgün'ün en yakın arkadaşı da yazmış.", "en": "Nilgün's closest friend has written too." },
+        "concrete": { "tr": "Suna'yla konuş.", "en": "Talk to Suna." }
+      },
+      {
+        "target": { "topic": "t-ece" },
+        "direction": { "tr": "Provayı biri telefonla çekmiş.", "en": "Someone filmed the rehearsal." },
+        "concrete": { "tr": "Ece'ye Perşembe akşamını sor.", "en": "Ask Ece about Thursday evening." }
+      },
+      {
+        "target": { "open": "p-ece" },
+        "direction": { "tr": "Ece'nin videosu bir sayfada duruyor.", "en": "Ece's video is up on a page." },
+        "concrete": { "tr": "Arama'da Ece'nin Taşlık sayfasını aç.", "en": "Open Ece's Taşlık page in Search." }
+      },
+      {
+        "target": { "topic": "t-mert" },
+        "direction": { "tr": "O akşam ışığa bakan biri vardı.", "en": "Someone was on the lights that evening." },
+        "concrete": { "tr": "Mert'le konuş.", "en": "Talk to Mert." }
+      },
+      {
+        "target": { "ask": ["mert", "gizli-numara"] },
+        "direction": { "tr": "Mert bir şey fark etmiş gibi.", "en": "Mert seems to have noticed something." },
+        "concrete": { "tr": "Mert'e \"gizli numara\"yı sor.", "en": "Ask Mert about \"the hidden number\"." }
+      },
+      {
+        "target": { "topic": "t-haldun-salon" },
+        "direction": { "tr": "Üçüncü mesajda bir salon geçiyor.", "en": "The third message mentions a hall." },
+        "concrete": { "tr": "Haldun Hoca'yla küçük salonu konuş.", "en": "Talk to Haldun Hoca about the small hall." }
+      },
+      {
+        "target": { "topic": "t-ece-2" },
+        "direction": { "tr": "Ece konuşmayı yarım bırakmıştı.", "en": "Ece left the conversation unfinished." },
+        "concrete": { "tr": "Ece'ye yeniden yaz.", "en": "Write to Ece again." }
+      },
+      {
+        "target": { "search": "ipek" },
+        "direction": { "tr": "Suna'nın yeğeninin de bir sayfası olabilir.", "en": "Suna's niece might have a page too." },
+        "concrete": { "tr": "Arama'da \"İpek\"i ara.", "en": "Search for \"İpek\"." }
+      },
+      {
+        "target": { "ask": ["suna", "yesil-elbise"] },
+        "direction": { "tr": "İpek'in fotoğrafındaki elbiseyi bir yerden tanıyorsun.", "en": "You've seen the dress in İpek's photo somewhere before." },
+        "concrete": { "tr": "Suna'ya \"yeşil elbise\"yi sor.", "en": "Ask Suna about \"the green dress\"." }
+      },
+      {
+        "target": { "topic": "t-suna-son" },
+        "direction": { "tr": "Suna anlatmaya hazır.", "en": "Suna is ready to talk." },
+        "concrete": { "tr": "Suna'yla konuşmayı bitir.", "en": "Finish the conversation with Suna." }
+      }
+    ]
+  },
+  "epilogue": {
+    "tr": "Cumartesi perde küçük salonda açıldı. Nilgün sahneye mor elbiseyle çıktı; Suna ön sırada, mendili elinde ağladı. Salı günü yeşil elbise temizlemeciden tertemiz döndü ve askısına asıldı. Müjgan Hanım: \"Nilgün Hanım iki bilet bırakmış şefim. Küçük salonmuş, erken gidelim.\"",
+    "en": "On Saturday the curtain rose in the small hall. Nilgün went on in the purple dress; Suna cried in the front row, handkerchief in hand. On Tuesday the green dress came back spotless from the cleaner's and went back on its hanger. Müjgan: \"Nilgün Hanım left us two tickets, chief. It's the small hall, so let's go early.\""
+  },
+  "teaser": {
+    "from": { "tr": "Aysel Hanım", "en": "Aysel Hanım" },
+    "text": { "tr": "Feride, pasajdaki yeni dükkânın kolonyasını kokladın mı? Bir kokla, sonra beni ara.", "en": "Feride, have you smelled the cologne at the new shop in the arcade? Smell it, then call me." }
+  }
+}
